@@ -44,7 +44,7 @@ def _hide_assignments(text):
 
 
 TOKEN_PATTERNS = (
-    re.compile(r"\bsk-(?=[a-z_-]{0,40}[A-Z0-9]|[a-z]{16})[A-Za-z0-9_-]+"),  # not sk-learn
+    re.compile(r"\bsk-(?!learn\b)[A-Za-z0-9_-]+"),  # sk-learn is a library, not a key
     re.compile(r"\b(?:[srp]k_(?:live|test)_|whsec_)[A-Za-z0-9]{8,}"),
     re.compile(r"\bgsk_[A-Za-z0-9_-]+"),
     re.compile(r"\bAIza[A-Za-z0-9_-]{10,}"),
