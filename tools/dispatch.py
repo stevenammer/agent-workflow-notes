@@ -4,6 +4,7 @@ import argparse
 import fcntl
 import json
 import os
+import re
 import shlex
 import subprocess
 import sys
@@ -13,6 +14,102 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 USAGE_LIMIT = ("usage limit", "rate limit", "too many requests", "quota exceeded")
+
+# Keep this deliberately small and local.  It is a safety net for worker output,
+# not a credential validator.
+SECRET_VALUE = r"(?:\"(?:[^\"\\]|\\.)*\"?|'(?:[^'\\]|\\.)*'?|[^\s,;&}\]]+)"
+# NAME=value, or NAME: value with optional quotes around the name (JSON, YAML, HTTP headers).
+SENSITIVE_VALUE = re.compile(r"(?:\\(?=\"))?" + SECRET_VALUE)
+ASSIGNMENT = re.compile(r"(?<![A-Za-z0-9_-])([A-Za-z0-9_-]{1,128})\\?[\"']?\s{0,8}[=:]\s{0,8}")
+SENSITIVE_NAME = re.compile(  # "token" must end the name or stand alone in it, so max_tokens stays readable
+    r"(?i)api[_-]?key|access[_-]?key|secret|password|passwd|private[_-]?key|token$|(?:^|[_-])token[_-]"
+)
+
+
+def _hide_assignments(text):
+    """Hide a value only after a sensitive name. Other names use up nothing, so "log: token=x" is still seen."""
+    out, kept = [], 0
+    for match in ASSIGNMENT.finditer(text):
+        if match.start() < kept or not SENSITIVE_NAME.search(match.group(1)):
+            continue
+        value = SENSITIVE_VALUE.match(text, match.end())
+        if value:
+            out += [text[kept:match.end()], "[REDACTED]"]
+            kept = value.end()
+    return "".join(out) + text[kept:]
+
+
+TOKEN_PATTERNS = (
+    re.compile(r"\bsk-[A-Za-z0-9_-]+"),
+    re.compile(r"\bgsk_[A-Za-z0-9_-]+"),
+    re.compile(r"\bAIza[A-Za-z0-9_-]{10,}"),
+    re.compile(r"\b(?:gh[pousr]_|github_pat_|glpat-|hf_|r8_|npm_)[A-Za-z0-9_-]{12,}"),
+    re.compile(r"\bxox[a-z]-[A-Za-z0-9-]{8,}"),
+    re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"),
+    re.compile(r"\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]*"),
+    re.compile(r"(?i)\b(?:bearer|basic)\s+[A-Za-z0-9._~+/-]{8,}=*"),
+)
+COOKIE = re.compile(r"(?i)\b((?:set-)?cookie\s*:\s*)[^\r\n]+")
+URL_PASSWORD = re.compile(r"(://[^\s/:@]*:)[^\s/@]+(@)")
+PRIVATE_KEY_BEGIN = re.compile(r"-----BEGIN(?: [A-Z0-9]+)* PRIVATE KEY-----")
+PRIVATE_KEY_END = re.compile(r"-----END(?: [A-Z0-9]+)* PRIVATE KEY-----")
+
+
+class Redactor:
+    """Redact a stream one line at a time before it is persisted or printed."""
+
+    def __init__(self):
+        self.in_private_key = False
+
+    def redact(self, text):
+        out = ""
+        while True:  # a key block may start and end anywhere in a line
+            if self.in_private_key:
+                end = PRIVATE_KEY_END.search(text)
+                if not end:
+                    return out
+                self.in_private_key = False
+                text = text[end.end():]
+            begin = PRIVATE_KEY_BEGIN.search(text)
+            if not begin:
+                return out + self._redact_plain(text)
+            out += self._redact_plain(text[:begin.start()]) + "[REDACTED PRIVATE KEY]"
+            self.in_private_key = True
+            text = text[begin.end():]
+
+    @staticmethod
+    def _redact_plain(text):
+        # Whole keys go first, so "Authorization: Bearer x" can't lose only its first word.
+        for pattern in TOKEN_PATTERNS:
+            text = pattern.sub("[REDACTED]", text)
+        text = COOKIE.sub(r"\1[REDACTED]", text)
+        text = URL_PASSWORD.sub(r"\1[REDACTED]\2", text)
+        text = _hide_assignments(text)
+        return text
+
+
+def redact_text(text):
+    """Redact text intended for console output, including multi-line key blocks."""
+    redactor = Redactor()
+    return "".join(redactor.redact(line) for line in text.splitlines(keepends=True))
+
+
+def redact_run(log_path, command, receipt=None, popen=subprocess.Popen):
+    """Run a child and write only redacted combined output to *log_path*."""
+    Path(log_path).parent.mkdir(parents=True, exist_ok=True)
+    redactor = Redactor()
+    with Path(log_path).open("w", encoding="utf-8") as log:
+        child = popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                      text=True, errors="replace")
+        assert child.stdout is not None
+        with child.stdout:
+            for line in child.stdout:
+                log.write(redactor.redact(line))
+                log.flush()
+        rc = child.wait()
+    if receipt:
+        Path(receipt).write_text(json.dumps({"exit_code": rc}) + "\n")
+    return rc
 
 
 @contextmanager
@@ -50,17 +147,17 @@ def prompt_for(job, queue_dir=Path.cwd()):
 def launch(job, dry_run=False, popen=subprocess.Popen, queue_dir=Path.cwd()):
     worktree = os.path.abspath(job["worktree"])
     complete = completion_path(job)
-    cmd = [os.environ.get("WORKER_SETSID", "setsid"), "-f", "sh", "-c",
-           '"$0" exec -s workspace-write -m "$1" -C "$2" "$3"; rc=$?; '
-           'printf \'{"exit_code":%s}\\n\' "$rc" > "$4"; exit "$rc"',
-           os.environ.get("WORKER_CODEX", "codex"), model_for(job), worktree, prompt_for(job, queue_dir), str(complete)]
+    log = ROOT / ".dispatch" / (job["id"] + ".log")
+    worker = [os.environ.get("WORKER_CODEX", "codex"), "exec", "-s", "workspace-write",
+              "-m", model_for(job), "-C", worktree, prompt_for(job, queue_dir)]
+    cmd = [os.environ.get("WORKER_SETSID", "setsid"), "-f", sys.executable, str(Path(__file__).resolve()),
+           "--redact-run", str(log), "--receipt", str(complete), "--"] + worker
     if dry_run:
-        print("WOULD LAUNCH " + shlex.join(cmd))
+        print("WOULD LAUNCH " + redact_text(shlex.join(cmd)))
         return
     complete.parent.mkdir(exist_ok=True)   # only a real launch touches the disk
     complete.unlink(missing_ok=True)
-    with (ROOT / ".dispatch" / (job["id"] + ".log")).open("ab") as log:
-        popen(cmd, stdout=log, stderr=subprocess.STDOUT, start_new_session=False)
+    popen(cmd, start_new_session=False)
     job["status"] = "running"
     job["started_at"] = int(time.time())
     print("LAUNCHED " + job["id"])
@@ -100,11 +197,15 @@ def finish(job, dry_run=False, run=subprocess.run):
 def tick(queue, limit, dry_run=False):
     with locked_queue(queue, write=not dry_run) as data:
         all_jobs = jobs(data)
+        now = time.time()
+        for job in all_jobs:
+            if (job.get("lane") == "codex" and job.get("status") == "backoff"
+                    and job.get("retry_after", 0) <= now):
+                job["status"] = "ready"
         for job in all_jobs:
             if job.get("lane") == "codex" and job.get("status") == "running":
                 finish(job, dry_run=dry_run)
         active = sum(j.get("lane") == "codex" and j.get("status") == "running" for j in all_jobs)
-        now = time.time()
         for job in all_jobs:
             if active >= limit:
                 break
@@ -117,18 +218,51 @@ def tick(queue, limit, dry_run=False):
                 active += 1
 
 
+def watch(queue, limit, seconds, dry_run=False, sleep=time.sleep):
+    """Keep ticking while codex work is active, waiting through usage backoff."""
+    while True:
+        tick(queue, limit, dry_run=dry_run)
+        with locked_queue(queue, write=False) as data:
+            relevant = [job for job in jobs(data) if job.get("lane") == "codex"]
+            active = [job for job in relevant if job.get("status") in ("ready", "running")]
+            waiting = [job for job in relevant if job.get("status") == "backoff"]
+        if not active and not waiting:
+            return
+        if waiting and not active:
+            delay = max(0, min(job.get("retry_after", time.time()) for job in waiting) - time.time())
+            sleep(max(seconds, delay))
+        else:
+            sleep(seconds)
+
+
 def main(argv=None):
+    # This private entry point is used by the detached child.  It must be
+    # handled before normal argument parsing so the child command remains opaque.
+    raw = sys.argv[1:] if argv is None else argv
+    if raw and raw[0] == "--redact-run":
+        if len(raw) < 6 or raw[2] != "--receipt" or raw[4] != "--":
+            raise SystemExit("invalid redaction wrapper arguments")
+        return redact_run(raw[1], raw[5:], receipt=raw[3])
     parser = argparse.ArgumentParser()
     parser.add_argument("--queue", default="queue.json")
     parser.add_argument("--limit", type=int, default=int(os.environ.get("DISPATCH_LIMIT", "1")))
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--watch", type=float, metavar="SECONDS",
+                        help="repeat ticks until codex jobs finish (or retry after backoff)")
     args = parser.parse_args(argv)
     if args.limit < 1:
         parser.error("--limit must be at least one")
+    if args.watch is not None and args.watch <= 0:
+        parser.error("--watch must be greater than zero")
+    if args.watch is not None and args.dry_run:
+        parser.error("--watch can't be used with --dry-run")
     queue = Path(args.queue)
     if not queue.is_file():
         parser.error("queue does not exist: %s" % queue)
-    tick(queue, args.limit, args.dry_run)
+    if args.watch is None:
+        tick(queue, args.limit, args.dry_run)
+    else:
+        watch(queue, args.limit, args.watch)
 
 
 if __name__ == "__main__":
