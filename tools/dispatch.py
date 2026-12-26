@@ -22,15 +22,19 @@ SECRET_VALUE = r"(?:\"(?:[^\"\\]|\\.)*\"?|'(?:[^'\\]|\\.)*'?|[^\s,;&}\]]+)"
 SENSITIVE_VALUE = re.compile(r"(?:\\(?=\"))?" + SECRET_VALUE)
 ASSIGNMENT = re.compile(r"(?<![A-Za-z0-9_-])([A-Za-z0-9_-]{1,128})\\?[\"']?\s{0,8}[=:]\s{0,8}")
 SENSITIVE_NAME = re.compile(  # "token" must end the name or stand alone in it, so max_tokens stays readable
-    r"(?i)api[_-]?key|access[_-]?key|secret|password|passwd|private[_-]?key|token$|(?:^|[_-])token[_-]"
+    r"(?i)api[_-]?key|access[_-]?key|secret|password|passwd|passphrase|private[_-]?key|token$|(?:^|[_-])token[_-]"
+    r"|(?:^|[_-])pwd$|credentials?$"
 )
+# Settings about a secret, not the secret: password_min_length, secret_name, eos_token.
+HARMLESS_NAME = re.compile(r"(?i)[_-](?:name|length|policy|type|count|limit)$|^(?:bos|eos|pad|unk|sep|cls|mask)_token$")
 
 
 def _hide_assignments(text):
     """Hide a value only after a sensitive name. Other names use up nothing, so "log: token=x" is still seen."""
     out, kept = [], 0
     for match in ASSIGNMENT.finditer(text):
-        if match.start() < kept or not SENSITIVE_NAME.search(match.group(1)):
+        name = match.group(1)
+        if match.start() < kept or HARMLESS_NAME.search(name) or not SENSITIVE_NAME.search(name):
             continue
         value = SENSITIVE_VALUE.match(text, match.end())
         if value:
@@ -40,17 +44,28 @@ def _hide_assignments(text):
 
 
 TOKEN_PATTERNS = (
-    re.compile(r"\bsk-[A-Za-z0-9_-]+"),
+    re.compile(r"\bsk-(?=[a-z_-]{0,40}[A-Z0-9]|[a-z]{16})[A-Za-z0-9_-]+"),  # not sk-learn
+    re.compile(r"\b(?:[srp]k_(?:live|test)_|whsec_)[A-Za-z0-9]{8,}"),
     re.compile(r"\bgsk_[A-Za-z0-9_-]+"),
     re.compile(r"\bAIza[A-Za-z0-9_-]{10,}"),
     re.compile(r"\b(?:gh[pousr]_|github_pat_|glpat-|hf_|r8_|npm_)[A-Za-z0-9_-]{12,}"),
     re.compile(r"\bxox[a-z]-[A-Za-z0-9-]{8,}"),
     re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"),
     re.compile(r"\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]*"),
-    re.compile(r"(?i)\b(?:bearer|basic)\s+[A-Za-z0-9._~+/-]{8,}=*"),
+    re.compile(r"(?i)\bbearer\s+[A-Za-z0-9._~+/-]{8,}=*"),
+    re.compile(r"\b(?i:basic)\s+(?=[A-Za-z0-9+/]+[A-Z0-9=])[A-Za-z0-9+/]{8,}=*"),  # not "basic formatting"
 )
 COOKIE = re.compile(r"(?i)\b((?:set-)?cookie\s*:\s*)[^\r\n]+")
 URL_PASSWORD = re.compile(r"(://[^\s/:@]*:)[^\s/@]+(@)")
+# Places a secret sits with no NAME=value: each keeps group 1 and hides the rest.
+IN_CONTEXT = (
+    re.compile(r"(?i)(\bauthorization[\"']?\s{0,8}[:=]\s{0,8}[\"']?)(?:(?:token|apikey|key|digest|negotiate)\s+[^\s\"',]+|[^\s\"',]{16,})"),
+    re.compile(r"(?i)((?:^|\s)--?(?:password|passwd|passphrase|pwd|token|secret|api-?key|access-token|auth-token|client-secret)\s+)(?!-)\S+"),
+    re.compile(r"((?:^|\s)(?:-u|--user)\s+[\"']?(?!\d+:\d+\b)[^\s:\"']{1,128}:)[^\s\"']+"),
+    re.compile(r"(://)(?=[^\s/:@]*\d)[^\s/:@]{12,}(?=@)"),
+    re.compile(r"(?i)([?&](?:auth|key|sig|signature|x-(?:amz|goog)-(?:signature|credential))=)[^\s&#\"']+"),
+    re.compile(r"(?i)(\b(?:password|passphrase|api key|secret|token)\s+(?:is|was)\s+)(?=\S*\d)\S{6,}"),
+)
 PRIVATE_KEY_BEGIN = re.compile(r"-----BEGIN(?: [A-Z0-9]+)* PRIVATE KEY-----")
 PRIVATE_KEY_END = re.compile(r"-----END(?: [A-Z0-9]+)* PRIVATE KEY-----")
 
@@ -84,8 +99,9 @@ class Redactor:
             text = pattern.sub("[REDACTED]", text)
         text = COOKIE.sub(r"\1[REDACTED]", text)
         text = URL_PASSWORD.sub(r"\1[REDACTED]\2", text)
-        text = _hide_assignments(text)
-        return text
+        for pattern in IN_CONTEXT:
+            text = pattern.sub(r"\1[REDACTED]", text)
+        return _hide_assignments(text)
 
 
 def redact_text(text):
