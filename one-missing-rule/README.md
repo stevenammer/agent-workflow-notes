@@ -11,11 +11,11 @@ So I added it and rebuilt those six apps, twice with each version of the instruc
 | Original | 7 of 12 | 3 of 12 |
 | One line added | 5 of 12 | 7 of 12 |
 
-The rule I locked first: the new line helped if refusals dropped enough to pass Fisher's exact test at 0.05. It came out at 0.34. My guess was 6 refusals falling to 1, and that was wrong.
+The rule I locked first: the new line helped if refusals dropped enough to pass Fisher's exact test at 0.05. It came out at 0.34, testing for fewer refusals only. My guess was 6 refusals falling to 1, and that was wrong.
 
 More apps worked with the extra line, 7 against 3. I'd said beforehand that count wouldn't decide anything, so treat it as a reason to test more.
 
-**What I take from it:** saying the rule isn't enough for this model. Next I'd have the checker's complaint go back to the builder, or have plain code fix the storage name.
+**What I take from it:** saying the rule didn't reliably stop the mistake on these six apps. Next I'd have the checker's complaint go back to the builder, or have plain code fix the storage name.
 
 ## Limits
 
