@@ -30,6 +30,8 @@ This page was drafted by Claude from the build record. Numbers come from one pro
 ## Limits
 One person, one project, about three days, different models doing different jobs. It can't rank the models.
 
+Try it yourself: [two AI assistants sharing one folder](two-assistants-one-folder/README.md). A builder, a reviewer, and a person who has the last word. It takes about five minutes.
+
 One small test: [does telling the builder one missing rule fix it?](one-missing-rule/README.md) Can't tell.
 
 Local model picks and speed tests: [n100-compute-notes](https://github.com/stevenammer/n100-compute-notes).
