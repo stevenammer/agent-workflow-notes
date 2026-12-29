@@ -1,0 +1,24 @@
+{"app": "s06", "round": 1, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s06", "round": 1, "rules": "original", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s06", "round": 2, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s06", "round": 2, "rules": "original", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s11", "round": 1, "rules": "one line added", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 1, "clicks_checked": 3, "works": false}
+{"app": "s11", "round": 1, "rules": "original", "refused_for_that_rule": true, "other_faults": 2, "clicks_right": 1, "clicks_checked": 3, "works": false}
+{"app": "s11", "round": 2, "rules": "one line added", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 2, "clicks_checked": 3, "works": false}
+{"app": "s11", "round": 2, "rules": "original", "refused_for_that_rule": true, "other_faults": 3, "clicks_right": 2, "clicks_checked": 3, "works": false}
+{"app": "s12", "round": 1, "rules": "one line added", "refused_for_that_rule": true, "other_faults": 3, "clicks_right": 3, "clicks_checked": 3, "works": false}
+{"app": "s12", "round": 1, "rules": "original", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s12", "round": 2, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s12", "round": 2, "rules": "original", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": false}
+{"app": "s13", "round": 1, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s13", "round": 1, "rules": "original", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": false}
+{"app": "s13", "round": 2, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 3, "clicks_checked": 3, "works": true}
+{"app": "s13", "round": 2, "rules": "original", "refused_for_that_rule": false, "other_faults": 2, "clicks_right": 3, "clicks_checked": 3, "works": false}
+{"app": "s14", "round": 1, "rules": "one line added", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 2, "clicks_checked": 2, "works": false}
+{"app": "s14", "round": 1, "rules": "original", "refused_for_that_rule": false, "other_faults": 1, "clicks_right": 2, "clicks_checked": 2, "works": false}
+{"app": "s14", "round": 2, "rules": "one line added", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 1, "clicks_checked": 2, "works": false}
+{"app": "s14", "round": 2, "rules": "original", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 2, "clicks_checked": 2, "works": false}
+{"app": "s23", "round": 1, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 2, "clicks_checked": 2, "works": true}
+{"app": "s23", "round": 1, "rules": "original", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 2, "clicks_checked": 2, "works": false}
+{"app": "s23", "round": 2, "rules": "one line added", "refused_for_that_rule": false, "other_faults": 0, "clicks_right": 2, "clicks_checked": 2, "works": true}
+{"app": "s23", "round": 2, "rules": "original", "refused_for_that_rule": true, "other_faults": 0, "clicks_right": 2, "clicks_checked": 2, "works": false}
