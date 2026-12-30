@@ -1,0 +1,3 @@
+way 4: F1 0.344 to 0.524, middle 0.478; found 26 to 45; false alarms 17 to 31; on ordinary days 7 to 14
+way 5: F1 0.446 to 0.446, middle 0.446; found 31 to 31; false alarms 5 to 5; on ordinary days 2 to 2
+runs where way 4 passed the rule (0.05 above way 5, no more false alarms on ordinary days): 0 of 20; runs where it simply scored higher: 11

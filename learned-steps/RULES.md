@@ -11,3 +11,5 @@
 Learned steps 0.368, hand checks 0.446, alarm words 0.277, names and times 0.167, dated log 0. Learned steps are dropped in this form. Nothing clears the bar to wire in: the best way found 31 of 103.
 What worked was arithmetic on times: every stuck job (12 of 12, ways 1 and 5) and every deadline (14 of 14, way 4). What failed was anything that has to be read, such as a quiet failure (at most 2 of 12) or a claimed approval (at most 5 of 11).
 My guesses were 0.20 and 0.30, low for both, right about the order and the verdict.
+
+**Correction, same day:** way 4 breaks ties by Python's random set order. Over 20 seeds it scores 0.344 to 0.524 (middle 0.478), above way 5 in 11 of 20, and it fails the rule in all 20 on false alarms (7 to 14 on ordinary days against 2). The verdict stands and the ranking doesn't.
