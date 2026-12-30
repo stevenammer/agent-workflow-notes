@@ -24,6 +24,8 @@ I guessed that quoting alarm words would do as well as Qwen, 60% each. It got 20
 
 The script that lists what changed can now have Qwen read the new files too. It's a switch, not the default, because it takes the laptop about 45 seconds a folder, and up to three minutes. The file names stay beside it. The alarm-word version was dropped: it needed a 20-point lead over file names and got 15.
 
+**Its first real try went badly.** Given two of our own files, it read a list of guesses about an experiment as instructions and said to go ahead with them. One try proves little, but it's the kind of mistake that matters, so the switch stays off.
+
 ## What this can't show
 
 AI writers made every folder, and AI markers scored them. No person has checked the marks. gpt-oss-20b, one of the markers, is a small cousin of the 120b model it was marking, and may like its writing. Qwen and granite are 2 apart, which is nothing. Real folders are bigger and messier than these.
