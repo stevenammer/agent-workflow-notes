@@ -36,4 +36,6 @@ One small test: [does telling the builder one missing rule fix it?](one-missing-
 
 Another: [do learned steps beat a plain checklist?](learned-steps/README.md) No by the rule set in advance, though they sometimes scored higher. Both missed most of it.
 
+And one that worked: [can a small model on a cheap laptop tell you what changed?](what-changed/README.md) Good reports on 46 of 61 made-up folders, and misleading on 5.
+
 Local model picks and speed tests: [n100-compute-notes](https://github.com/stevenammer/n100-compute-notes).

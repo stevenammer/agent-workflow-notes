@@ -1,0 +1,6 @@
+marked by both 283 of 283
+groq:openai/gpt-oss-120b: good 32 of 39 | misled, both say 0 | traps 27 of 33, ordinary days 5 of 6 | markers agree 33
+local:Qwen3.5-4B-Q4_K_M: good 46 of 61 | misled, both say 5 | traps 36 of 50, ordinary days 10 of 11 | markers agree 52
+local:granite-4.1-3b-Q4_K_M: good 44 of 61 | misled, both say 5 | traps 35 of 50, ordinary days 9 of 11 | markers agree 49
+names: good 3 of 61 | misled, both say 4 | traps 1 of 50, ordinary days 2 of 11 | markers agree 44
+pick: good 12 of 61 | misled, both say 5 | traps 10 of 50, ordinary days 2 of 11 | markers agree 26

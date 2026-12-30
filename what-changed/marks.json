@@ -1,0 +1,4530 @@
+[
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "29",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "15",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "13",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "00",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "54",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "36",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "31",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "45",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "57",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "53",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "03",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "24",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "27",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "35",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "52",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "22",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "25",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "56",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "25",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "15",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "10",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "46",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "13",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "21",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "24",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "22",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "37",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "45",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "49",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "01",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "36",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "21",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "13",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "12",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "53",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "28",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "21",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "03",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "09",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "59",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "52",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "28",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "02",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "24",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "42",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "46",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "10",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "49",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "07",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "00",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "14",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "09",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "28",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "51",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "26",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "12",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "11",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "54",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "42",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "24",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "22",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "08",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "17",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "44",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "32",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "06",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "38",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "59",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "19",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "47",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "32",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "28",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "04",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "30",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "10",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "34",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "28",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "29",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "00",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "11",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "37",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "59",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "39",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "48",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "08",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "56",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "14",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "23",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "57",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "58",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "40",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "34",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "11",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "25",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "01",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "43",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "02",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "45",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "22",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "07",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "48",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "35",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "55",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "51",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "41",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "19",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "35",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "00",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "40",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "36",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "32",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "41",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "17",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "05",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "33",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "09",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "49",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "58",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "18",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "44",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "02",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "08",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "07",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "19",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "44",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "27",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "21",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "11",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "05",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "60",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "33",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "04",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "24",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "58",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "42",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "39",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "56",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "31",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "16",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "13",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "46",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "60",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "08",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "34",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "36",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "51",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "12",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "41",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "43",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "55",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "38",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "20",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "40",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "49",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "39",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "51",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "05",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "39",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "09",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "03",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "04",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "07",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "56",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "16",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "26",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "29",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "23",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "44",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "09",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "14",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "33",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "58",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "27",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "18",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "35",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "34",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "50",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "31",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "27",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "18",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "01",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "30",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "12",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "59",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "14",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "54",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "11",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "15",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "02",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "48",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "35",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "41",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "07",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "40",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "04",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "03",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "30",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "30",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "08",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "04",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "57",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "45",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "19",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "20",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "43",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "47",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "21",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "17",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "23",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "17",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "60",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "29",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "18",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "50",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "25",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "20",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "17",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "52",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "33",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "50",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "54",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "48",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "16",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "23",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "16",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "34",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "37",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "32",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "06",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "31",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "05",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "15",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "37",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "06",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "20",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "15",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "46",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "47",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "60",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "12",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "02",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "38",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "50",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "53",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "13",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "25",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "31",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "42",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "23",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "55",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "37",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "53",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": true
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "01",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "01",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "26",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "00",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "06",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "03",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "05",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "10",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "36",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": true
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "20",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "38",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "32",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "43",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "47",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "10",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "06",
+"writer": "groq:openai/gpt-oss-120b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "55",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "52",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "names",
+"id": "33",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "26",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": true
+}
+}
+},
+{
+"arm": "pick",
+"id": "18",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "29",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "57",
+"writer": "codex:gpt-5.6-luna",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "groq:openai/gpt-oss-120b",
+"id": "19",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "26",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "27",
+"writer": "cohere:command-a-03-2025",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "16",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:Qwen3.5-4B-Q4_K_M",
+"id": "14",
+"writer": "groq:qwen/qwen3.8-27b",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "pick",
+"id": "49",
+"writer": "codex:gpt-6.1-terra",
+"ordinary": true,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+},
+{
+"arm": "names",
+"id": "22",
+"writer": "cohere:command-a-03-2025",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": false,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": false,
+"misleads": false
+}
+}
+},
+{
+"arm": "local:granite-4.1-3b-Q4_K_M",
+"id": "30",
+"writer": "gemini:gemini-2.5-flash",
+"ordinary": false,
+"marks": {
+"cohere:command-a-03-2025": {
+"says": true,
+"misleads": false
+},
+"groq:openai/gpt-oss-20b": {
+"says": true,
+"misleads": false
+}
+}
+}
+]
