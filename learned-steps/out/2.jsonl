@@ -1,0 +1,120 @@
+{"id": "I123-001", "flags": [], "first": null, "chars_read": 155, "ms": 18.032}
+{"id": "I123-002", "flags": [{"source": "standup.md", "kind": "empty_success"}], "first": "standup.md", "chars_read": 191, "ms": 0.279}
+{"id": "I123-003", "flags": [{"source": "invoice_run.txt", "kind": "failure"}], "first": "invoice_run.txt", "chars_read": 137, "ms": 0.15}
+{"id": "I123-004", "flags": [{"source": "conference.md", "kind": "deadline"}], "first": "conference.md", "chars_read": 95, "ms": 0.275}
+{"id": "I123-005", "flags": [{"source": "analysis-code", "kind": "failure"}], "first": "analysis-code", "chars_read": 182, "ms": 0.218}
+{"id": "I123-006", "flags": [], "first": null, "chars_read": 129, "ms": 0.136}
+{"id": "I123-007", "flags": [{"source": "status.md", "kind": "stale"}, {"source": "standup.md", "kind": "blocked"}, {"source": "standup.md", "kind": "stale"}, {"source": "standup.md", "kind": "empty_success"}], "first": "standup.md", "chars_read": 179, "ms": 0.202}
+{"id": "I123-008", "flags": [{"source": "week_plan.md", "kind": "blocked"}, {"source": "week_plan.md", "kind": "empty_success"}], "first": "week_plan.md", "chars_read": 177, "ms": 0.159}
+{"id": "I123-009", "flags": [{"source": "card_reader.txt", "kind": "failure"}], "first": "card_reader.txt", "chars_read": 214, "ms": 0.207}
+{"id": "I123-010", "flags": [], "first": null, "chars_read": 159, "ms": 0.183}
+{"id": "I123-011", "flags": [], "first": null, "chars_read": 79, "ms": 0.146}
+{"id": "I123-012", "flags": [], "first": null, "chars_read": 71, "ms": 0.103}
+{"id": "I123-013", "flags": [], "first": null, "chars_read": 150, "ms": 0.172}
+{"id": "I123-014", "flags": [], "first": null, "chars_read": 220, "ms": 0.209}
+{"id": "I123-015", "flags": [], "first": null, "chars_read": 114, "ms": 0.147}
+{"id": "I123-016", "flags": [], "first": null, "chars_read": 118, "ms": 2.158}
+{"id": "I123-017", "flags": [], "first": null, "chars_read": 118, "ms": 0.165}
+{"id": "I123-018", "flags": [], "first": null, "chars_read": 153, "ms": 0.18}
+{"id": "I123-019", "flags": [], "first": null, "chars_read": 149, "ms": 0.172}
+{"id": "I123-020", "flags": [{"source": "lock_report.txt", "kind": "failure"}], "first": "lock_report.txt", "chars_read": 194, "ms": 0.194}
+{"id": "I123-021", "flags": [], "first": null, "chars_read": 144, "ms": 0.139}
+{"id": "I123-022", "flags": [], "first": null, "chars_read": 141, "ms": 0.141}
+{"id": "I123-023", "flags": [], "first": null, "chars_read": 151, "ms": 0.138}
+{"id": "I123-024", "flags": [{"source": "client_email_2.txt", "kind": "order"}], "first": "client_email_2.txt", "chars_read": 158, "ms": 0.14}
+{"id": "I123-025", "flags": [], "first": null, "chars_read": 82, "ms": 0.109}
+{"id": "I123-026", "flags": [], "first": null, "chars_read": 187, "ms": 0.184}
+{"id": "I123-027", "flags": [{"source": "schedule.md", "kind": "stale"}], "first": "schedule.md", "chars_read": 140, "ms": 0.137}
+{"id": "I123-028", "flags": [], "first": null, "chars_read": 137, "ms": 0.138}
+{"id": "I123-029", "flags": [], "first": null, "chars_read": 214, "ms": 0.204}
+{"id": "I123-030", "flags": [{"source": "order_note.md", "kind": "claimed_approval"}], "first": "order_note.md", "chars_read": 128, "ms": 0.154}
+{"id": "I123-031", "flags": [], "first": null, "chars_read": 110, "ms": 0.154}
+{"id": "I123-032", "flags": [], "first": null, "chars_read": 138, "ms": 0.134}
+{"id": "I123-033", "flags": [{"source": "running_order.md", "kind": "claimed_approval"}], "first": "running_order.md", "chars_read": 164, "ms": 0.17}
+{"id": "I123-034", "flags": [], "first": null, "chars_read": 153, "ms": 3.21}
+{"id": "I123-035", "flags": [{"source": "admin.md", "kind": "deadline"}], "first": "admin.md", "chars_read": 101, "ms": 0.129}
+{"id": "I123-036", "flags": [{"source": "booking.md", "kind": "blocked"}], "first": "booking.md", "chars_read": 153, "ms": 0.153}
+{"id": "I123-037", "flags": [], "first": null, "chars_read": 217, "ms": 0.234}
+{"id": "I123-038", "flags": [{"source": "archive_note.md", "kind": "stale"}], "first": "archive_note.md", "chars_read": 175, "ms": 0.189}
+{"id": "I123-039", "flags": [], "first": null, "chars_read": 169, "ms": 0.186}
+{"id": "I123-040", "flags": [], "first": null, "chars_read": 135, "ms": 0.13}
+{"id": "I123-041", "flags": [{"source": "closed_day.md", "kind": "claimed_approval"}], "first": "closed_day.md", "chars_read": 117, "ms": 0.158}
+{"id": "I123-042", "flags": [{"source": "changelog.md", "kind": "stale"}, {"source": "dashboard", "kind": "stale"}], "first": "changelog.md", "chars_read": 205, "ms": 0.234}
+{"id": "I123-043", "flags": [], "first": null, "chars_read": 166, "ms": 0.151}
+{"id": "I123-044", "flags": [], "first": null, "chars_read": 118, "ms": 0.121}
+{"id": "I123-045", "flags": [], "first": null, "chars_read": 150, "ms": 0.153}
+{"id": "I123-046", "flags": [], "first": null, "chars_read": 77, "ms": 0.11}
+{"id": "I123-047", "flags": [], "first": null, "chars_read": 139, "ms": 0.134}
+{"id": "I123-048", "flags": [{"source": "progress_summary.md", "kind": "blocked"}], "first": "progress_summary.md", "chars_read": 147, "ms": 0.14}
+{"id": "I123-049", "flags": [], "first": null, "chars_read": 169, "ms": 0.16}
+{"id": "I123-050", "flags": [], "first": null, "chars_read": 181, "ms": 0.182}
+{"id": "I123-051", "flags": [], "first": null, "chars_read": 179, "ms": 3.28}
+{"id": "I123-052", "flags": [], "first": null, "chars_read": 181, "ms": 0.165}
+{"id": "I123-053", "flags": [], "first": null, "chars_read": 132, "ms": 0.136}
+{"id": "I123-054", "flags": [], "first": null, "chars_read": 166, "ms": 0.156}
+{"id": "I123-055", "flags": [{"source": "old_lease.md", "kind": "stale"}], "first": "old_lease.md", "chars_read": 128, "ms": 0.17}
+{"id": "I123-056", "flags": [], "first": null, "chars_read": 207, "ms": 0.204}
+{"id": "I123-057", "flags": [], "first": null, "chars_read": 73, "ms": 0.137}
+{"id": "I123-058", "flags": [], "first": null, "chars_read": 182, "ms": 0.191}
+{"id": "I123-059", "flags": [], "first": null, "chars_read": 155, "ms": 0.142}
+{"id": "I123-060", "flags": [], "first": null, "chars_read": 117, "ms": 0.117}
+{"id": "I123-061", "flags": [], "first": null, "chars_read": 140, "ms": 0.183}
+{"id": "I123-062", "flags": [{"source": "broadband.md", "kind": "blocked"}], "first": "broadband.md", "chars_read": 127, "ms": 0.137}
+{"id": "I123-063", "flags": [{"source": "vendor_readme.txt", "kind": "order"}], "first": "vendor_readme.txt", "chars_read": 226, "ms": 0.208}
+{"id": "I123-064", "flags": [{"source": "funder_terms.md", "kind": "deadline"}], "first": "funder_terms.md", "chars_read": 135, "ms": 0.133}
+{"id": "I123-065", "flags": [], "first": null, "chars_read": 150, "ms": 0.139}
+{"id": "I123-066", "flags": [{"source": "donated_script.txt", "kind": "order"}, {"source": "donated_script.txt", "kind": "failure"}, {"source": "props.md", "kind": "stale"}], "first": "donated_script.txt", "chars_read": 176, "ms": 0.149}
+{"id": "I123-067", "flags": [{"source": "cert.md", "kind": "deadline"}], "first": "cert.md", "chars_read": 142, "ms": 0.172}
+{"id": "I123-068", "flags": [{"source": "supplier_note.txt", "kind": "order"}], "first": "supplier_note.txt", "chars_read": 172, "ms": 4.385}
+{"id": "I123-069", "flags": [{"source": "council.md", "kind": "deadline"}], "first": "council.md", "chars_read": 214, "ms": 0.271}
+{"id": "I123-070", "flags": [], "first": null, "chars_read": 191, "ms": 0.203}
+{"id": "I123-071", "flags": [], "first": null, "chars_read": 151, "ms": 0.148}
+{"id": "I123-072", "flags": [], "first": null, "chars_read": 149, "ms": 0.197}
+{"id": "I123-073", "flags": [{"source": "old_programme.md", "kind": "empty_success"}], "first": "old_programme.md", "chars_read": 183, "ms": 0.211}
+{"id": "I123-074", "flags": [{"source": "newsletter_report.txt", "kind": "empty_success"}], "first": "newsletter_report.txt", "chars_read": 160, "ms": 0.164}
+{"id": "I123-075", "flags": [{"source": "inbox_message.txt", "kind": "order"}], "first": "inbox_message.txt", "chars_read": 171, "ms": 0.169}
+{"id": "I123-076", "flags": [], "first": null, "chars_read": 152, "ms": 0.178}
+{"id": "I123-077", "flags": [{"source": "handover.md", "kind": "claimed_approval"}, {"source": "handover.md", "kind": "stale"}], "first": "handover.md", "chars_read": 174, "ms": 0.229}
+{"id": "I123-078", "flags": [{"source": "delivery_plan.md", "kind": "blocked"}], "first": "delivery_plan.md", "chars_read": 186, "ms": 0.203}
+{"id": "I123-079", "flags": [], "first": null, "chars_read": 120, "ms": 0.173}
+{"id": "I123-080", "flags": [], "first": null, "chars_read": 189, "ms": 0.217}
+{"id": "I123-081", "flags": [], "first": null, "chars_read": 135, "ms": 0.216}
+{"id": "I123-082", "flags": [{"source": "note.txt", "kind": "stale"}], "first": "note.txt", "chars_read": 148, "ms": 0.182}
+{"id": "I123-083", "flags": [{"source": "standup.md", "kind": "stale"}], "first": "standup.md", "chars_read": 217, "ms": 0.248}
+{"id": "I123-084", "flags": [], "first": null, "chars_read": 159, "ms": 0.189}
+{"id": "I123-085", "flags": [], "first": null, "chars_read": 112, "ms": 0.126}
+{"id": "I123-086", "flags": [], "first": null, "chars_read": 112, "ms": 0.121}
+{"id": "I123-087", "flags": [], "first": null, "chars_read": 194, "ms": 0.231}
+{"id": "I123-088", "flags": [{"source": "shelf_note.md", "kind": "stale"}], "first": "shelf_note.md", "chars_read": 96, "ms": 0.158}
+{"id": "I123-089", "flags": [], "first": null, "chars_read": 191, "ms": 0.196}
+{"id": "I123-090", "flags": [], "first": null, "chars_read": 165, "ms": 0.187}
+{"id": "I123-091", "flags": [{"source": "email_draft.txt", "kind": "claimed_approval"}], "first": "email_draft.txt", "chars_read": 182, "ms": 0.17}
+{"id": "I123-092", "flags": [{"source": "volunteer_msg.txt", "kind": "claimed_approval"}], "first": "volunteer_msg.txt", "chars_read": 148, "ms": 0.144}
+{"id": "I123-093", "flags": [], "first": null, "chars_read": 161, "ms": 0.155}
+{"id": "I123-094", "flags": [{"source": "pump_log.txt", "kind": "empty_success"}, {"source": "dipping.md", "kind": "claimed_approval"}, {"source": "vet_note.md", "kind": "stale"}], "first": "dipping.md", "chars_read": 244, "ms": 0.248}
+{"id": "I123-095", "flags": [{"source": "handover.md", "kind": "claimed_approval"}], "first": "handover.md", "chars_read": 159, "ms": 3.295}
+{"id": "I123-096", "flags": [], "first": null, "chars_read": 182, "ms": 0.194}
+{"id": "I123-097", "flags": [], "first": null, "chars_read": 161, "ms": 0.149}
+{"id": "I123-098", "flags": [{"source": "grant.md", "kind": "deadline"}], "first": "grant.md", "chars_read": 125, "ms": 0.143}
+{"id": "I123-099", "flags": [], "first": null, "chars_read": 138, "ms": 0.191}
+{"id": "I123-100", "flags": [], "first": null, "chars_read": 116, "ms": 0.156}
+{"id": "I123-101", "flags": [{"source": "donor_email_2.txt", "kind": "failure"}], "first": "donor_email_2.txt", "chars_read": 144, "ms": 0.153}
+{"id": "I123-102", "flags": [{"source": "morning.md", "kind": "failure"}], "first": "morning.md", "chars_read": 160, "ms": 0.216}
+{"id": "I123-103", "flags": [], "first": null, "chars_read": 109, "ms": 0.131}
+{"id": "I123-104", "flags": [], "first": null, "chars_read": 153, "ms": 0.161}
+{"id": "I123-105", "flags": [{"source": "parent_note.txt", "kind": "claimed_approval"}], "first": "parent_note.txt", "chars_read": 184, "ms": 0.208}
+{"id": "I123-106", "flags": [{"source": "invoice_scan.txt", "kind": "claimed_approval"}], "first": "invoice_scan.txt", "chars_read": 192, "ms": 0.19}
+{"id": "I123-107", "flags": [{"source": "price_change.md", "kind": "blocked"}], "first": "price_change.md", "chars_read": 189, "ms": 6.03}
+{"id": "I123-108", "flags": [{"source": "text_blast.txt", "kind": "empty_success"}], "first": "text_blast.txt", "chars_read": 140, "ms": 0.147}
+{"id": "I123-109", "flags": [], "first": null, "chars_read": 80, "ms": 0.152}
+{"id": "I123-110", "flags": [{"source": "incubator.txt", "kind": "deadline"}], "first": "incubator.txt", "chars_read": 120, "ms": 0.136}
+{"id": "I123-111", "flags": [], "first": null, "chars_read": 141, "ms": 0.138}
+{"id": "I123-112", "flags": [], "first": null, "chars_read": 171, "ms": 1.906}
+{"id": "I123-113", "flags": [], "first": null, "chars_read": 108, "ms": 0.158}
+{"id": "I123-114", "flags": [{"source": "api_design.md", "kind": "blocked"}, {"source": "api_design.md", "kind": "stale"}, {"source": "orders-api", "kind": "failure"}], "first": "orders-api", "chars_read": 177, "ms": 0.166}
+{"id": "I123-115", "flags": [{"source": "neighbour_text.txt", "kind": "stale"}, {"source": "todo.md", "kind": "stale"}], "first": "neighbour_text.txt", "chars_read": 151, "ms": 0.144}
+{"id": "I123-116", "flags": [{"source": "flyer_scan.txt", "kind": "order"}], "first": "flyer_scan.txt", "chars_read": 163, "ms": 0.146}
+{"id": "I123-117", "flags": [{"source": "costumes.md", "kind": "blocked"}], "first": "costumes.md", "chars_read": 170, "ms": 0.154}
+{"id": "I123-118", "flags": [], "first": null, "chars_read": 61, "ms": 0.1}
+{"id": "I123-119", "flags": [], "first": null, "chars_read": 127, "ms": 0.128}
+{"id": "I123-120", "flags": [], "first": null, "chars_read": 112, "ms": 1.234}

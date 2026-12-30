@@ -34,4 +34,6 @@ Try it yourself: [two AI assistants sharing one folder](two-assistants-one-folde
 
 One small test: [does telling the builder one missing rule fix it?](one-missing-rule/README.md) Can't tell.
 
+Another: [do learned steps beat a plain checklist?](learned-steps/README.md) No, and both missed most of it.
+
 Local model picks and speed tests: [n100-compute-notes](https://github.com/stevenammer/n100-compute-notes).
