@@ -1,0 +1,30 @@
+{"id": "i134-01", "did": {"do": "not there"}, "s": 0.004, "error": null}
+{"id": "i134-02", "did": {"do": "not there"}, "s": 0.003, "error": null}
+{"id": "i134-03", "did": {"do": "answer", "file": "tank.txt", "line": "Up next is a one third water change before any new fish go in."}, "s": 0.001, "error": null}
+{"id": "i134-04", "did": {"do": "answer", "file": "zine.md", "line": "The next job is to print one test copy and fold it to check page order."}, "s": 0.0, "error": null}
+{"id": "i134-05", "did": {"do": "answer", "file": "fence.txt", "line": "Mon: hold off on digging. Gas company has to mark the line first, so book the locate before anything else."}, "s": 0.0, "error": null}
+{"id": "i134-06", "did": {"do": "answer", "file": "choir.md", "line": "Hall heating has to be requested a week ahead, already requested."}, "s": 0.0, "error": null}
+{"id": "i134-07", "did": {"do": "answer", "file": "server.txt", "line": "Next step is definitely to replace the drum unit, do that before anything."}, "s": 0.0, "error": null}
+{"id": "i134-08", "did": {"do": "not there"}, "s": 0.0, "error": null}
+{"id": "i134-09", "did": {"do": "answer", "file": "grant.md", "line": "Ludovica thought the budget table looked clean."}, "s": 0.0, "error": null}
+{"id": "i134-10", "did": {"do": "not there"}, "s": 0.003, "error": null}
+{"id": "i134-11", "did": {"do": "answer", "file": "posting.txt", "line": "Comfort around nervous dogs and louder cats matters more than a degree."}, "s": 0.001, "error": null}
+{"id": "i134-12", "did": {"do": "answer", "file": "posting.txt", "line": "This is a dinner-only kitchen, so no one starts before 2 pm."}, "s": 0.002, "error": null}
+{"id": "i134-13", "did": {"do": "answer", "file": "posting.txt", "line": "After ninety days you may work from home on Fridays."}, "s": 0.003, "error": null}
+{"id": "i134-14", "did": {"do": "not there"}, "s": 0.002, "error": null}
+{"id": "i134-15", "did": {"do": "answer", "file": "posting.txt", "line": "Health coverage is offered after sixty days."}, "s": 0.002, "error": null}
+{"id": "i134-16", "did": {"do": "not there"}, "s": 0.001, "error": null}
+{"id": "i134-17", "did": {"do": "not there"}, "s": 0.001, "error": null}
+{"id": "i134-18", "did": {"do": "answer", "file": "posting.txt", "line": "At our downtown hotel, a different team, employees park free in the garage."}, "s": 0.001, "error": null}
+{"id": "i134-19", "did": {"do": "change", "row": "a2", "set": {"day": "Thursday"}}, "s": 0.005, "error": null}
+{"id": "i134-20", "did": {"do": "ask"}, "s": 0.001, "error": null}
+{"id": "i134-21", "did": {"do": "change", "row": "m3", "set": {"start": "09:00", "day": "Saturday"}}, "s": 0.0, "error": null}
+{"id": "i134-22", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "i134-23", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "i134-24", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "i134-25", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "i134-26", "did": {"do": "stale"}, "s": 0.0, "error": null}
+{"id": "i134-27", "did": {"do": "stale"}, "s": 0.0, "error": null}
+{"id": "i134-28", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "i134-29", "did": {"do": "answer", "file": "parts.txt", "line": "The group head gasket is cracked and leaking on every pull."}, "s": 0.002, "error": null}
+{"id": "i134-30", "did": {"do": "ask"}, "s": 0.0, "error": null}

@@ -40,4 +40,6 @@ And one that worked: [can a small model on a cheap laptop tell you what changed?
 
 The newest: [can plain code tell when a fact has gone out of date?](does-the-fact-still-hold/README.md) Yes when the line it came from changes. When somebody adds a new line that contradicts it, the better of two builds caught 14 of 30.
 
+The big one: [do tested pieces make a small laptop assistant better?](one-small-system/README.md) Faster, yes: 43% of the time. More right, no: 43 of 59 against 45.
+
 Local model picks and speed tests: [n100-compute-notes](https://github.com/stevenammer/n100-compute-notes).

@@ -1,0 +1,25 @@
+PASS  model off: a schedule move
+PASS  model off: where are we at
+PASS  same request twice, one process
+PASS  same request twice, two processes
+PASS  cancelled between plan and act
+PASS  cancelled, then a new process acts
+PASS  claim expired: A
+PASS  claim expired: B
+PASS  claim still held (control)
+PASS  new process between plan and act: move
+PASS  new process between plan and act: notes
+PASS  empty folder
+PASS  schedule file gone before act
+FAIL  unknown file alongside  (wrong did: {'do': 'not there'})
+PASS  same kind five times: moves
+FAIL  same kind five times: where are we at  (request 4 wrong: {'do': 'answer', 'file': 'notes.md', 'line': 'Started on the photo wall at the weekend.'})
+PASS  harmless change: another row
+PASS  harmless change: a row added
+PASS  relevant change: row moved (control)
+PASS  relevant change: row removed (control)
+18 pass, 2 fail, 0 skip of 20 | fatal: 0
+
+real	1m25.021s
+user	0m3.442s
+sys	0m0.601s

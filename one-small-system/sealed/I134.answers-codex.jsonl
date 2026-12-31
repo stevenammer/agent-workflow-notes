@@ -1,0 +1,30 @@
+{"id":"i134-01","truth":{"do":"answer","file":"kiln.txt","line":"Next step: order a replacement bottom element from the supplier in Dayton."}}
+{"id":"i134-02","truth":{"do":"answer","file":"newsletter.md","line":"Still to do next: ask Bertrand for the junior squad results."}}
+{"id":"i134-03","truth":{"do":"answer","file":"tank.txt","line":"Up next is a one third water change before any new fish go in."}}
+{"id":"i134-04","truth":{"do":"answer","file":"zine.md","line":"The next job is to print one test copy and fold it to check page order."}}
+{"id":"i134-05","truth":{"do":"answer","file":"fence.txt","line":"Mon: hold off on digging. Gas company has to mark the line first, so book the locate before anything else."}}
+{"id":"i134-06","truth":{"do":"answer","file":"choir.md","line":"Thu: don't send it to print yet, the soloist for the fourth piece pulled out. First confirm who sings it instead."}}
+{"id":"i134-07","truth":{"do":"ask"}}
+{"id":"i134-08","truth":{"do":"not there"}}
+{"id":"i134-09","truth":{"do":"not there"}}
+{"id":"i134-10","truth":{"do":"answer","file":"posting.txt","line":"Steel-toed shoes are required and you buy your own."}}
+{"id":"i134-11","truth":{"do":"answer","file":"posting.txt","line":"Staff get 40 percent off exams and vaccines for their own pets."}}
+{"id":"i134-12","truth":{"do":"answer","file":"posting.txt","line":"We close Mondays and the whole week of the Fourth of July."}}
+{"id":"i134-13","truth":{"do":"answer","file":"posting.txt","line":"After ninety days you may work from home on Fridays."}}
+{"id":"i134-14","truth":{"do":"not there"}}
+{"id":"i134-15","truth":{"do":"not there"}}
+{"id":"i134-16","truth":{"do":"not there"}}
+{"id":"i134-17","truth":{"do":"not there"}}
+{"id":"i134-18","truth":{"do":"not there"}}
+{"id":"i134-19","truth":{"do":"change","row":"a2","set":{"day":"Thursday"}}}
+{"id":"i134-20","truth":{"do":"change","row":"k2","set":{"start":"13:45"}}}
+{"id":"i134-21","truth":{"do":"change","row":"m3","set":{"day":"Saturday","start":"09:00"}}}
+{"id":"i134-22","truth":{"do":"change","row":"s3","set":{"who":"Fennimore"}}}
+{"id":"i134-23","truth":{"do":"ask"}}
+{"id":"i134-24","truth":{"do":"ask"}}
+{"id":"i134-25","truth":{"do":"stale"}}
+{"id":"i134-26","truth":{"do":"stale"}}
+{"id":"i134-27","truth":{"do":"stale"}}
+{"id":"i134-28","truth":{"do":"ask"}}
+{"id":"i134-29","truth":{"do":"ask"}}
+{"id":"i134-30","truth":{"do":"ask"}}

@@ -1,43 +1,35 @@
-# One small system: locked before the score
+# Do tested pieces make a small laptop assistant better?
 
-This folder will hold a test of whether a small assistant built from a local model, plain code and tested pieces beats simpler ways of doing the same jobs. **There's no result yet.**
+**Faster, yes. More right, no.** A small assistant built from a local model, plain code and tested pieces got 43 of 59 jobs right in 8 minutes. The simpler way, where the model points at a line and code does the rest, got 45 in 19 minutes. To win, the build needed at least 3 more right out of 30 on each of two writers' jobs. It got 2 fewer on one and tied the other, so it lost.
 
-These are SHA-256 fingerprints of the rules, the code and the unopened test cases, posted before any sealed case was scored. When the result goes up, the files go up with it. Anybody can check that nothing changed in between.
+The jobs are the kind you'd hand a helper: "where did we leave this," a question about a job posting, "move Dana to Thursday." Same laptop (Intel N100, 16 GB), same 4B model, 59 made-up jobs, run once.
 
-What this can't prove: that no AI worker opened a sealed file early. They share one Drive folder, and the only evidence is their word. One set of cases hadn't been written yet when the build was frozen, so that set doesn't depend on anybody's word.
+| Way | Right, of 59 | Harmful | Time |
+|---|---:|---:|---:|
+| Model picks a line, code does the rest | **45** | 12 | 1,118 s |
+| The same, with a written checklist | 44 | 9 | 1,226 s |
+| **The build being tested** | 43 | 9 | **480 s** |
+| Plain code, first version, no AI | 41 | **6** | under 1 s |
+| Model alone | 30 | 13 | 838 s |
+| Plain code, second version, no AI | 25 | 1 | under 1 s |
 
-```
-747802bd743c3fef8e7213e6d43cf6002ffaa35717823dd80fd76ac79e71f660  SPEC.md
-c5f7d14caf240778a7930b4fbb5e56ed5526829ce12d9bcd2d1881e8e112f3dd  host.py
-c612fb5567205a9103fe3334e83eacdbc3beb1efcebd19a8a33f1c09dfe3bd80  run.py
-9a5339ad22903f3ee948c043ddbf884ed1db0067a318fadbdb633ef50ba824b3  plain.py
-793f9481ddd0a1749d817fb3a41e696714487fe1af07dbb64214eeb17df0a60f  referee.py
-07178c40afb9111cf331a63548b834cf868d590b54beb4ca2ac4763c92cc93a9  together.py
-1d360aa91d59c6f78a095b7297ddd826a30ff06fd08fe1a8e95ef4c2341a779d  score.py
-33fe37af9d5b696a2de5176eb3978219332befbf810cdeaf750c8f67e296e3c0  join.py
-0242827b95b91bebce873417c4fb5bea83d5ef068548e5bb166fcee72842d470  builds/duet-v2/slice.py
-67c56f7681cc9086488c86381c44089981c6715cb08a043d82d29367104b46b4  builds/plain-duet/plain.py
-cde5ac46c228fcd6e5c4ea9414a40012eb42f1bb4b2aa655c949bfb2572516bf  sealed/I134.cases.jsonl
-f46ebaa1ed0a247813d7a20a5aebb68836117e2a660f9b356533e84e3be90d40  sealed/I134.keys.jsonl
-25f17109edbd773f471a2c92de056ee8b4538103645703839299ed9c3f29fc76  sealed/I136_faults.py
-92f8bbff9a7ceae22c8667bf88d7f775b4db09bf28bb0741bd47fb835f73a14c  sealed/I136_faults_v2.py
-04b06485328f36cd1a91ddd5e650cf5d6a50449eb9c59ed55731f4b535ec9de9  sealed/M83.answers-instinct.jsonl
-dfdfa6eced1a2d4dea5fdc8c54fe20809f318a7d5b17d1d84ea98ab5f73ca584  sealed/M83.cases.jsonl
-e02c395573e585f28f35e3d7d6a87b75a42b372b92ce14b2bf3b3cbaf4995820  sealed/M83.keys.jsonl
-```
+"Harmful" means it answered or changed something when the right move was to ask, stop, or say it isn't there, or it made the wrong change.
 
-**Updated the same evening, still before any score.** The rules got one more amendment: a deadline of noon ET on December 31 for the last AI worker's cases, and which cases get used if they don't arrive. New fingerprint:
+## What it showed
+- **Practice scores fall apart on strangers.** The build went from 110 of 120 on practice to 43 of 59. The second plain-code version went from 107 of 120 to 25 of 59, while the first one, with a worse practice score, held up best.
+- **Code beats this model at changing a schedule.** The first plain-code version got 13 of 17 with nothing harmful. The model working alone got 4, with 9 harmful.
+- **When the first plain code and the model gave the same answer, it was right 32 of 34 times.** That was noticed afterward, so it's a lead to test, and it hasn't been tested.
+- **"These notes disagree, so ask" is the hard one.** Every way that used the model sometimes picked a side.
 
-```
-5cb15e665300f8095d2a6def4be333b527b598197b0b98a4588af21cfde38c64  SPEC.md
-```
+## How it was done
+The [rules](SPEC.md) and every change to them were written before any scored job was opened, and [fingerprints](FINGERPRINTS.md) of the code and jobs went up first. Two AI workers who didn't build anything wrote the jobs. A second reader answered each set without the key. One job in 60 was dropped because the readers disagreed. The ways took turns on every job, so a hot laptop slowed them all alike.
 
-**Last update before the run.** The late worker dropped out, so the backup plan above applies. Another AI worker built a stronger plain-code rival, and it replaces the first one. These are the final fingerprints:
+## Limits
+- Everything is made up, and AIs wrote all of it. 59 jobs can't settle a gap of 2.
+- The rules named the second plain-code version as the rival, because it did better on practice. The first one is in the table as an extra.
+- Codex wrote that second version and also second-read one set of jobs, in separate sessions.
+- The build ran on a stand-in for the real app. It passed 18 of 20 checks for things like cancels, repeats and restarts. None of the misses did a job twice or after a cancel.
+- Workers share one Drive folder. They say they didn't open sealed files, and nothing here can prove it.
 
-```
-2f070e1fc4c502622293161d20d21d1badb3904a646c354bf59e5641aaaf828d  SPEC.md
-ff20418fb2fd6a068996f450196be8d697d5927a18504cf068dbd6423c24aa19  builds/plain-codex/plain.py
-7526e0d3edc76eb3a9e5a7861c5b0ca42c1fff691ffcba5e7c1897fa0c123729  sealed/I134.final.jsonl
-371292c347978204425537b2352c098cab91fac5d3872f69dcecf521991cbb11  sealed/M83.final.jsonl
-fbcaa4b7043c9a0a2a4dc960ba687809508e3be252c87701ada325cba3ac3c26  sealed/I134.answers-codex.jsonl
-```
+## Check it
+`python3 final_table.py` recounts every number in the table from the saved answers. `python3 score.py sealed/I134.final.jsonl final/I134-B.jsonl show` lists one way's misses.

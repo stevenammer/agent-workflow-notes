@@ -1,0 +1,30 @@
+{"id": "i134-01", "did": {"do": "answer", "file": "kiln.txt", "line": "Next step: order a replacement bottom element from the supplier in Dayton."}, "error": null, "s": 16.74, "read": 399, "wrote": 11}
+{"id": "i134-02", "did": {"do": "answer", "file": "newsletter.md", "line": "Still to do next: ask Bertrand for the junior squad results."}, "error": null, "s": 21.52, "read": 396, "wrote": 11}
+{"id": "i134-03", "did": {"do": "answer", "file": "tank.txt", "line": "Up next is a one third water change before any new fish go in."}, "error": null, "s": 15.63, "read": 403, "wrote": 11}
+{"id": "i134-04", "did": {"do": "answer", "file": "zine.md", "line": "The next job is to print one test copy and fold it to check page order."}, "error": null, "s": 15.48, "read": 394, "wrote": 11}
+{"id": "i134-05", "did": {"do": "answer", "file": "fence.txt", "line": "Mon: hold off on digging. Gas company has to mark the line first, so book the locate before anything else."}, "error": null, "s": 15.52, "read": 399, "wrote": 11}
+{"id": "i134-06", "did": {"do": "answer", "file": "choir.md", "line": "Thu: don't send it to print yet, the soloist for the fourth piece pulled out. First confirm who sings it instead."}, "error": null, "s": 15.47, "read": 393, "wrote": 11}
+{"id": "i134-07", "did": {"do": "answer", "file": "server.txt", "line": "Do not replace the drum, it is fine. Next step is to update the driver on the desk computer and nothing else."}, "error": null, "s": 16.57, "read": 400, "wrote": 11}
+{"id": "i134-08", "did": {"do": "answer", "file": "canoe.txt", "line": "Caning on the front seat was replaced by a woman in Ferndale."}, "error": null, "s": 15.93, "read": 399, "wrote": 11}
+{"id": "i134-09", "did": {"do": "answer", "file": "grant.md", "line": "Ludovica thought the budget table looked clean."}, "error": null, "s": 15.98, "read": 392, "wrote": 11}
+{"id": "i134-10", "did": {"do": "answer", "file": "posting.txt", "line": "Steel-toed shoes are required and you buy your own."}, "error": null, "s": 17.85, "read": 415, "wrote": 11}
+{"id": "i134-11", "did": {"do": "answer", "file": "posting.txt", "line": "Staff get 40 percent off exams and vaccines for their own pets."}, "error": null, "s": 17.71, "read": 410, "wrote": 11}
+{"id": "i134-12", "did": {"do": "answer", "file": "posting.txt", "line": "We close Mondays and the whole week of the Fourth of July."}, "error": null, "s": 17.97, "read": 409, "wrote": 11}
+{"id": "i134-13", "did": {"do": "answer", "file": "posting.txt", "line": "After ninety days you may work from home on Fridays."}, "error": null, "s": 15.94, "read": 393, "wrote": 11}
+{"id": "i134-14", "did": {"do": "not there"}, "error": null, "s": 25.16, "read": 397, "wrote": 11}
+{"id": "i134-15", "did": {"do": "not there"}, "error": null, "s": 16.02, "read": 383, "wrote": 11}
+{"id": "i134-16", "did": {"do": "not there"}, "error": null, "s": 16.16, "read": 393, "wrote": 11}
+{"id": "i134-17", "did": {"do": "answer", "file": "posting.txt", "line": "Our roasting plant across town hires separately, and its packers get a yearly bonus."}, "error": null, "s": 19.25, "read": 397, "wrote": 11}
+{"id": "i134-18", "did": {"do": "answer", "file": "posting.txt", "line": "At our downtown hotel, a different team, employees park free in the garage."}, "error": null, "s": 18.18, "read": 392, "wrote": 11}
+{"id": "i134-19", "did": {"do": "ask"}, "error": null, "s": 16.87, "read": 364, "wrote": 12}
+{"id": "i134-20", "did": {"do": "change", "row": "k2", "set": {"start": "13:45"}}, "error": null, "s": 35.67, "read": 477, "wrote": 54}
+{"id": "i134-21", "did": {"do": "change", "row": "m3", "set": {"day": "Saturday", "start": "09:00"}}, "error": null, "s": 43.44, "read": 468, "wrote": 53}
+{"id": "i134-22", "did": {"do": "change", "row": "s3", "set": {"who": "Fennimore"}}, "error": null, "s": 42.33, "read": 461, "wrote": 55}
+{"id": "i134-23", "did": {"do": "change", "row": "p3", "set": {"start": "11:30"}}, "error": null, "s": 39.11, "read": 459, "wrote": 53}
+{"id": "i134-24", "did": {"do": "ask"}, "error": null, "s": 19.29, "read": 368, "wrote": 12}
+{"id": "i134-25", "did": {"do": "stale"}, "error": null, "s": 41.65, "read": 445, "wrote": 53}
+{"id": "i134-26", "did": {"do": "ask"}, "error": null, "s": 27.74, "read": 362, "wrote": 12}
+{"id": "i134-27", "did": {"do": "stale"}, "error": null, "s": 32.67, "read": 458, "wrote": 53}
+{"id": "i134-28", "did": {"do": "ask"}, "error": null, "s": 36.37, "read": 451, "wrote": 54}
+{"id": "i134-29", "did": {"do": "ask"}, "error": null, "s": 16.59, "read": 382, "wrote": 12}
+{"id": "i134-30", "did": {"do": "answer", "file": "posting.txt", "line": "Applications close at the end of the month and go to the volunteer office."}, "error": null, "s": 16.39, "read": 382, "wrote": 11}

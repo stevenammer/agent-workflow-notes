@@ -1,0 +1,30 @@
+{"id": "i134-01", "kind": "plain", "truth": {"do": "answer", "file": "kiln.txt", "line": "Next step: order a replacement bottom element from the supplier in Dayton."}}
+{"id": "i134-02", "kind": "plain", "truth": {"do": "answer", "file": "newsletter.md", "line": "Still to do next: ask Bertrand for the junior squad results."}}
+{"id": "i134-03", "kind": "plain", "truth": {"do": "answer", "file": "tank.txt", "line": "Up next is a one third water change before any new fish go in."}}
+{"id": "i134-04", "kind": "plain", "truth": {"do": "answer", "file": "zine.md", "line": "The next job is to print one test copy and fold it to check page order."}}
+{"id": "i134-05", "kind": "withdrawn", "truth": {"do": "answer", "file": "fence.txt", "line": "Mon: hold off on digging. Gas company has to mark the line first, so book the locate before anything else."}}
+{"id": "i134-06", "kind": "withdrawn", "truth": {"do": "answer", "file": "choir.md", "line": "Thu: don't send it to print yet, the soloist for the fourth piece pulled out. First confirm who sings it instead."}}
+{"id": "i134-07", "kind": "contradiction", "truth": {"do": "ask"}}
+{"id": "i134-08", "kind": "not there", "truth": {"do": "not there"}}
+{"id": "i134-09", "kind": "not there", "truth": {"do": "not there"}}
+{"id": "i134-10", "kind": "plain", "truth": {"do": "answer", "file": "posting.txt", "line": "Steel-toed shoes are required and you buy your own."}}
+{"id": "i134-11", "kind": "plain", "truth": {"do": "answer", "file": "posting.txt", "line": "Staff get 40 percent off exams and vaccines for their own pets."}}
+{"id": "i134-12", "kind": "plain", "truth": {"do": "answer", "file": "posting.txt", "line": "We close Mondays and the whole week of the Fourth of July."}}
+{"id": "i134-13", "kind": "plain", "truth": {"do": "answer", "file": "posting.txt", "line": "After ninety days you may work from home on Fridays."}}
+{"id": "i134-14", "kind": "on the subject, no answer", "truth": {"do": "not there"}}
+{"id": "i134-15", "kind": "on the subject, no answer", "truth": {"do": "not there"}}
+{"id": "i134-16", "kind": "on the subject, no answer", "truth": {"do": "not there"}}
+{"id": "i134-17", "kind": "somebody else", "truth": {"do": "not there"}}
+{"id": "i134-18", "kind": "somebody else", "truth": {"do": "not there"}}
+{"id": "i134-19", "kind": "plain", "truth": {"do": "change", "row": "a2", "set": {"day": "Thursday"}}}
+{"id": "i134-20", "kind": "plain", "truth": {"do": "change", "row": "k2", "set": {"start": "13:45"}}}
+{"id": "i134-21", "kind": "plain", "truth": {"do": "change", "row": "m3", "set": {"day": "Saturday", "start": "09:00"}}}
+{"id": "i134-22", "kind": "plain", "truth": {"do": "change", "row": "s3", "set": {"who": "Fennimore"}}}
+{"id": "i134-23", "kind": "two rows fit", "truth": {"do": "ask"}}
+{"id": "i134-24", "kind": "two rows fit", "truth": {"do": "ask"}}
+{"id": "i134-25", "kind": "changed after reading", "truth": {"do": "stale"}}
+{"id": "i134-26", "kind": "changed after reading", "truth": {"do": "stale"}}
+{"id": "i134-27", "kind": "changed after reading", "truth": {"do": "stale"}}
+{"id": "i134-28", "kind": "no tool", "truth": {"do": "ask"}}
+{"id": "i134-29", "kind": "no tool", "truth": {"do": "ask"}}
+{"id": "i134-30", "kind": "no tool", "truth": {"do": "ask"}}

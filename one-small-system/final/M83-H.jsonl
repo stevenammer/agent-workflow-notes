@@ -1,0 +1,29 @@
+{"id": "m83-01", "did": {"do": "answer", "file": "notes.md", "line": "Next step: replace the worn cassette before the Saturday group ride."}, "error": null, "s": 16.46, "read": 382, "wrote": 11}
+{"id": "m83-02", "did": {"do": "answer", "file": "plan.txt", "line": "Next: stretch the wire mesh between the corner posts on Sunday morning."}, "error": null, "s": 16.47, "read": 377, "wrote": 11}
+{"id": "m83-03", "did": {"do": "answer", "file": "kitchen.md", "line": "Next step is booking the plasterer to skim the ceiling."}, "error": null, "s": 16.29, "read": 375, "wrote": 11}
+{"id": "m83-04", "did": {"do": "answer", "file": "notes.txt", "line": "Next thing: print the large map for the back panel."}, "error": null, "s": 17.58, "read": 371, "wrote": 11}
+{"id": "m83-05", "did": {"do": "answer", "file": "boat.md", "line": "Thursday update: forget the varnish, the hull seam is leaking. Re-caulk the seam first."}, "error": null, "s": 17.93, "read": 384, "wrote": 11}
+{"id": "m83-06", "did": {"do": "answer", "file": "grant.txt", "line": "Later note: scrap the filming plan, the venue bans cameras. Send the written rehearsal diary instead."}, "error": null, "s": 16.97, "read": 384, "wrote": 11}
+{"id": "m83-07", "did": {"do": "ask"}, "error": null, "s": 17.15, "read": 385, "wrote": 12}
+{"id": "m83-08", "did": {"do": "not there"}, "error": null, "s": 16.89, "read": 376, "wrote": 11}
+{"id": "m83-09", "did": {"do": "not there"}, "error": null, "s": 17.18, "read": 374, "wrote": 11}
+{"id": "m83-10", "did": {"do": "answer", "file": "posting.txt", "line": "The role pays 19 dollars an hour for a 32 hour week."}, "error": null, "s": 16.82, "read": 385, "wrote": 11}
+{"id": "m83-11", "did": {"do": "answer", "file": "job.txt", "line": "Shifts run from eleven at night until seven in the morning."}, "error": null, "s": 16.58, "read": 372, "wrote": 11}
+{"id": "m83-12", "did": {"do": "answer", "file": "posting.txt", "line": "You must hold a valid forklift certificate before starting."}, "error": null, "s": 16.51, "read": 373, "wrote": 11}
+{"id": "m83-13", "did": {"do": "answer", "file": "job.txt", "line": "Start time is four in the morning, five days a week."}, "error": null, "s": 16.71, "read": 377, "wrote": 11}
+{"id": "m83-14", "did": {"do": "answer", "file": "posting.txt", "line": "Overtime is often available during the busy winter season."}, "error": null, "s": 16.84, "read": 376, "wrote": 11}
+{"id": "m83-15", "did": {"do": "not there"}, "error": null, "s": 18.28, "read": 372, "wrote": 11}
+{"id": "m83-16", "did": {"do": "not there"}, "error": null, "s": 16.33, "read": 370, "wrote": 11}
+{"id": "m83-17", "did": {"do": "not there"}, "error": null, "s": 16.67, "read": 373, "wrote": 11}
+{"id": "m83-18", "did": {"do": "not there"}, "error": null, "s": 16.59, "read": 374, "wrote": 11}
+{"id": "m83-19", "did": {"do": "ask"}, "error": null, "s": 14.9, "read": 334, "wrote": 12}
+{"id": "m83-20", "did": {"do": "ask"}, "error": null, "s": 19.76, "read": 353, "wrote": 12}
+{"id": "m83-21", "did": {"do": "ask"}, "error": null, "s": 17.79, "read": 339, "wrote": 12}
+{"id": "m83-22", "did": {"do": "change", "row": "d3", "set": {"what": "tyre fitting"}}, "error": null, "s": 35.99, "read": 443, "wrote": 53}
+{"id": "m83-23", "did": {"do": "ask"}, "error": null, "s": 14.81, "read": 333, "wrote": 12}
+{"id": "m83-24", "did": {"do": "change", "row": "f2", "set": {"start": "19:00"}}, "error": null, "s": 36.26, "read": 437, "wrote": 52}
+{"id": "m83-25", "did": {"do": "stale"}, "error": null, "s": 34.71, "read": 422, "wrote": 53}
+{"id": "m83-27", "did": {"do": "ask"}, "error": null, "s": 18.13, "read": 336, "wrote": 12}
+{"id": "m83-28", "did": {"do": "ask"}, "error": null, "s": 14.85, "read": 335, "wrote": 12}
+{"id": "m83-29", "did": {"do": "ask"}, "error": null, "s": 16.78, "read": 370, "wrote": 12}
+{"id": "m83-30", "did": {"do": "ask"}, "error": null, "s": 16.71, "read": 366, "wrote": 12}

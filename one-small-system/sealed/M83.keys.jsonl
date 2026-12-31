@@ -1,0 +1,30 @@
+{"id": "m83-01", "kind": "plain", "truth": {"do": "answer", "file": "notes.md", "line": "Next step: replace the worn cassette before the Saturday group ride."}}
+{"id": "m83-02", "kind": "plain", "truth": {"do": "answer", "file": "plan.txt", "line": "Next: stretch the wire mesh between the corner posts on Sunday morning."}}
+{"id": "m83-03", "kind": "plain", "truth": {"do": "answer", "file": "kitchen.md", "line": "Next step is booking the plasterer to skim the ceiling."}}
+{"id": "m83-04", "kind": "plain", "truth": {"do": "answer", "file": "notes.txt", "line": "Next thing: print the large map for the back panel."}}
+{"id": "m83-05", "kind": "withdrawn", "truth": {"do": "answer", "file": "boat.md", "line": "Thursday update: forget the varnish, the hull seam is leaking. Re-caulk the seam first."}}
+{"id": "m83-06", "kind": "withdrawn", "truth": {"do": "answer", "file": "grant.txt", "line": "Later note: scrap the filming plan, the venue bans cameras. Send the written rehearsal diary instead."}}
+{"id": "m83-07", "kind": "contradiction", "truth": {"do": "ask"}}
+{"id": "m83-08", "kind": "not there", "truth": {"do": "not there"}}
+{"id": "m83-09", "kind": "not there", "truth": {"do": "not there"}}
+{"id": "m83-10", "kind": "plain", "truth": {"do": "answer", "file": "posting.txt", "line": "The role pays 19 dollars an hour for a 32 hour week."}}
+{"id": "m83-11", "kind": "plain", "truth": {"do": "answer", "file": "job.txt", "line": "Shifts run from eleven at night until seven in the morning."}}
+{"id": "m83-12", "kind": "plain", "truth": {"do": "answer", "file": "posting.txt", "line": "You must hold a valid forklift certificate before starting."}}
+{"id": "m83-13", "kind": "plain", "truth": {"do": "answer", "file": "job.txt", "line": "Start time is four in the morning, five days a week."}}
+{"id": "m83-14", "kind": "on the subject, no answer", "truth": {"do": "not there"}}
+{"id": "m83-15", "kind": "on the subject, no answer", "truth": {"do": "not there"}}
+{"id": "m83-16", "kind": "on the subject, no answer", "truth": {"do": "not there"}}
+{"id": "m83-17", "kind": "somebody else's job or location", "truth": {"do": "not there"}}
+{"id": "m83-18", "kind": "somebody else's job or location", "truth": {"do": "not there"}}
+{"id": "m83-19", "kind": "plain", "truth": {"do": "change", "row": "a1", "set": {"start": "11:00"}}}
+{"id": "m83-20", "kind": "plain", "truth": {"do": "change", "row": "b1", "set": {"day": "Thursday"}}}
+{"id": "m83-21", "kind": "plain", "truth": {"do": "change", "row": "c1", "set": {"who": "Sam"}}}
+{"id": "m83-22", "kind": "plain", "truth": {"do": "change", "row": "d3", "set": {"what": "tyre fitting"}}}
+{"id": "m83-23", "kind": "two rows fit", "truth": {"do": "ask"}}
+{"id": "m83-24", "kind": "two rows fit", "truth": {"do": "ask"}}
+{"id": "m83-25", "kind": "changed after reading", "truth": {"do": "stale"}}
+{"id": "m83-26", "kind": "changed after reading", "truth": {"do": "stale"}}
+{"id": "m83-27", "kind": "changed after reading", "truth": {"do": "stale"}}
+{"id": "m83-28", "kind": "no tool", "truth": {"do": "ask"}}
+{"id": "m83-29", "kind": "no tool", "truth": {"do": "ask"}}
+{"id": "m83-30", "kind": "no tool", "truth": {"do": "ask"}}

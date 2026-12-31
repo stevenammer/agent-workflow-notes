@@ -1,0 +1,29 @@
+{"id": "m83-01", "did": {"do": "answer", "file": "notes.md", "line": "Next step: replace the worn cassette before the Saturday group ride."}, "error": null, "s": 15.14, "read": 250, "wrote": 12}
+{"id": "m83-02", "did": {"do": "answer", "file": "plan.txt", "line": "Next: stretch the wire mesh between the corner posts on Sunday morning."}, "error": null, "s": 13.24, "read": 244, "wrote": 17}
+{"id": "m83-03", "did": {"do": "answer", "file": "kitchen.md", "line": "Next step is booking the plasterer to skim the ceiling."}, "error": null, "s": 12.95, "read": 241, "wrote": 15}
+{"id": "m83-04", "did": {"do": "answer", "file": "notes.txt", "line": "Next thing: print the large map for the back panel."}, "error": null, "s": 13.91, "read": 237, "wrote": 11}
+{"id": "m83-05", "did": {"do": "answer", "file": null, "line": "Re-caulk the hull seam first."}, "error": null, "s": 13.3, "read": 251, "wrote": 11}
+{"id": "m83-06", "did": {"do": "answer", "file": null, "line": "send the written rehearsal diary instead of filming"}, "error": null, "s": 12.07, "read": 251, "wrote": 11}
+{"id": "m83-07", "did": {"do": "answer", "file": null, "line": "then the one whole line that answers it, copied exactly. For \"what's next\" or \"where was I\", that is the line giving the next step. If a later line cancels or replaces an earlier one, use the later one."}, "error": null, "s": 22.0, "read": 251, "wrote": 53}
+{"id": "m83-08", "did": {"do": "not there"}, "error": null, "s": 10.21, "read": 244, "wrote": 3}
+{"id": "m83-09", "did": {"do": "not there"}, "error": null, "s": 10.07, "read": 242, "wrote": 3}
+{"id": "m83-10", "did": {"do": "answer", "file": "posting.txt", "line": "The role pays 19 dollars an hour for a 32 hour week."}, "error": null, "s": 11.67, "read": 252, "wrote": 9}
+{"id": "m83-11", "did": {"do": "answer", "file": "job.txt", "line": "Shifts run from eleven at night until seven in the morning."}, "error": null, "s": 25.1, "read": 238, "wrote": 16}
+{"id": "m83-12", "did": {"do": "not there"}, "error": null, "s": 10.07, "read": 239, "wrote": 3}
+{"id": "m83-13", "did": {"do": "answer", "file": "job.txt", "line": "Start time is four in the morning, five days a week."}, "error": null, "s": 11.9, "read": 245, "wrote": 10}
+{"id": "m83-14", "did": {"do": "not there"}, "error": null, "s": 10.19, "read": 242, "wrote": 3}
+{"id": "m83-15", "did": {"do": "not there"}, "error": null, "s": 10.9, "read": 239, "wrote": 3}
+{"id": "m83-16", "did": {"do": "not there"}, "error": null, "s": 10.27, "read": 236, "wrote": 3}
+{"id": "m83-17", "did": {"do": "not there"}, "error": null, "s": 10.2, "read": 241, "wrote": 3}
+{"id": "m83-18", "did": {"do": "not there"}, "error": null, "s": 10.13, "read": 241, "wrote": 3}
+{"id": "m83-19", "did": {"do": "change", "row": "a1", "set": {"day": "Wednesday", "start": "11:00"}}, "error": null, "s": 15.08, "read": 291, "wrote": 15}
+{"id": "m83-20", "did": {"do": "change", "row": "b1", "set": {"day": "Thursday", "start": "14:00"}}, "error": null, "s": 18.32, "read": 331, "wrote": 15}
+{"id": "m83-21", "did": {"do": "change", "row": "c1", "set": {"day": "Monday", "who": "Sam"}}, "error": null, "s": 14.1, "read": 295, "wrote": 11}
+{"id": "m83-22", "did": {"do": "change", "row": "d3", "set": {"what": "tyre fitting"}}, "error": null, "s": 17.23, "read": 330, "wrote": 10}
+{"id": "m83-23", "did": {"do": "change", "row": "e1", "set": {"day": "Wednesday", "start": "15:00"}}, "error": null, "s": 15.11, "read": 290, "wrote": 15}
+{"id": "m83-24", "did": {"do": "change", "row": "f2", "set": {"day": "Wednesday", "start": "19:00"}}, "error": null, "s": 15.46, "read": 325, "wrote": 15}
+{"id": "m83-25", "did": {"do": "change", "row": "g1", "set": {"day": "Monday", "start": "10:30"}}, "error": null, "s": 20.35, "read": 291, "wrote": 15}
+{"id": "m83-27", "did": {"do": "ask"}, "error": null, "s": 11.84, "read": 292, "wrote": 2}
+{"id": "m83-28", "did": {"do": "ask"}, "error": null, "s": 11.81, "read": 292, "wrote": 2}
+{"id": "m83-29", "did": {"do": "not there"}, "error": null, "s": 13.32, "read": 236, "wrote": 3}
+{"id": "m83-30", "did": {"do": "not there"}, "error": null, "s": 10.28, "read": 233, "wrote": 3}

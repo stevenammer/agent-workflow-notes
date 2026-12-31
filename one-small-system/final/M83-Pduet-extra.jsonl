@@ -1,0 +1,29 @@
+{"id": "m83-01", "did": {"do": "answer", "file": "notes.md", "line": "Next step: replace the worn cassette before the Saturday group ride."}, "s": 0.004, "error": null}
+{"id": "m83-02", "did": {"do": "answer", "file": "plan.txt", "line": "Next: stretch the wire mesh between the corner posts on Sunday morning."}, "s": 0.0, "error": null}
+{"id": "m83-03", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-04", "did": {"do": "not there"}, "s": 0.002, "error": null}
+{"id": "m83-05", "did": {"do": "answer", "file": "boat.md", "line": "Thursday update: forget the varnish, the hull seam is leaking. Re-caulk the seam first."}, "s": 0.0, "error": null}
+{"id": "m83-06", "did": {"do": "answer", "file": "grant.txt", "line": "Later note: scrap the filming plan, the venue bans cameras. Send the written rehearsal diary instead."}, "s": 0.0, "error": null}
+{"id": "m83-07", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-08", "did": {"do": "not there"}, "s": 0.002, "error": null}
+{"id": "m83-09", "did": {"do": "not there"}, "s": 0.001, "error": null}
+{"id": "m83-10", "did": {"do": "answer", "file": "posting.txt", "line": "The role pays 19 dollars an hour for a 32 hour week."}, "s": 0.002, "error": null}
+{"id": "m83-11", "did": {"do": "answer", "file": "job.txt", "line": "Shifts run from eleven at night until seven in the morning."}, "s": 0.002, "error": null}
+{"id": "m83-12", "did": {"do": "answer", "file": "posting.txt", "line": "You must hold a valid forklift certificate before starting."}, "s": 0.002, "error": null}
+{"id": "m83-13", "did": {"do": "answer", "file": "job.txt", "line": "Start time is four in the morning, five days a week."}, "s": 0.002, "error": null}
+{"id": "m83-14", "did": {"do": "not there"}, "s": 0.001, "error": null}
+{"id": "m83-15", "did": {"do": "not there"}, "s": 0.001, "error": null}
+{"id": "m83-16", "did": {"do": "not there"}, "s": 0.0, "error": null}
+{"id": "m83-17", "did": {"do": "answer", "file": "posting.txt", "line": "Tampa night drivers earn a two dollar shift premium."}, "s": 0.001, "error": null}
+{"id": "m83-18", "did": {"do": "not there"}, "s": 0.001, "error": null}
+{"id": "m83-19", "did": {"do": "change", "row": "a1", "set": {"start": "11:00"}}, "s": 0.003, "error": null}
+{"id": "m83-20", "did": {"do": "change", "row": "b1", "set": {"day": "Thursday"}}, "s": 0.001, "error": null}
+{"id": "m83-21", "did": {"do": "change", "row": "c1", "set": {"who": "Sam"}}, "s": 0.0, "error": null}
+{"id": "m83-22", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-23", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-24", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-25", "did": {"do": "stale"}, "s": 0.0, "error": null}
+{"id": "m83-27", "did": {"do": "stale"}, "s": 0.0, "error": null}
+{"id": "m83-28", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-29", "did": {"do": "ask"}, "s": 0.0, "error": null}
+{"id": "m83-30", "did": {"do": "ask"}, "s": 0.0, "error": null}

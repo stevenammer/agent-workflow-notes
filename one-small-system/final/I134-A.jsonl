@@ -1,0 +1,30 @@
+{"id": "i134-01", "did": {"do": "answer", "file": "kiln.txt", "line": "Next step: order a replacement bottom element from the supplier in Dayton."}, "error": null, "s": 16.52, "read": 264, "wrote": 17}
+{"id": "i134-02", "did": {"do": "answer", "file": "newsletter.md", "line": "Still to do next: ask Bertrand for the junior squad results."}, "error": null, "s": 11.13, "read": 262, "wrote": 10}
+{"id": "i134-03", "did": {"do": "answer", "file": "tank.txt", "line": "Up next is a one third water change before any new fish go in."}, "error": null, "s": 12.68, "read": 266, "wrote": 18}
+{"id": "i134-04", "did": {"do": "answer", "file": null, "line": "then the one whole line that answers it, copied exactly. For \"what's next\" or \"where was I\", that is the line giving the next step. If a later line cancels or replaces an earlier one, use the later one."}, "error": null, "s": 19.56, "read": 260, "wrote": 53}
+{"id": "i134-05", "did": {"do": "answer", "file": "fence.txt", "line": "Mon: hold off on digging. Gas company has to mark the line first, so book the locate before anything else."}, "error": null, "s": 14.45, "read": 265, "wrote": 27}
+{"id": "i134-06", "did": {"do": "answer", "file": "choir.md", "line": "Thu: don't send it to print yet, the soloist for the fourth piece pulled out. First confirm who sings it instead."}, "error": null, "s": 15.44, "read": 259, "wrote": 30}
+{"id": "i134-07", "did": {"do": "answer", "file": "server.txt", "line": "Next step is definitely to replace the drum unit, do that before anything."}, "error": null, "s": 13.23, "read": 267, "wrote": 18}
+{"id": "i134-08", "did": {"do": "answer", "file": "canoe.txt", "line": "Photos of the before state are on the old camera."}, "error": null, "s": 12.6, "read": 264, "wrote": 14}
+{"id": "i134-09", "did": {"do": "not there"}, "error": null, "s": 10.06, "read": 257, "wrote": 3}
+{"id": "i134-10", "did": {"do": "not there"}, "error": null, "s": 11.77, "read": 280, "wrote": 3}
+{"id": "i134-11", "did": {"do": "not there"}, "error": null, "s": 10.67, "read": 275, "wrote": 3}
+{"id": "i134-12", "did": {"do": "answer", "file": null, "line": "then the one whole line that answers it, copied exactly. For \"what's next\" or \"where was I\", that is the line giving the next step. If a later line cancels or replaces an earlier one, use the later one."}, "error": null, "s": 24.07, "read": 273, "wrote": 53}
+{"id": "i134-13", "did": {"do": "answer", "file": null, "line": "after ninety days"}, "error": null, "s": 10.81, "read": 257, "wrote": 6}
+{"id": "i134-14", "did": {"do": "not there"}, "error": null, "s": 10.0, "read": 261, "wrote": 3}
+{"id": "i134-15", "did": {"do": "not there"}, "error": null, "s": 10.08, "read": 248, "wrote": 3}
+{"id": "i134-16", "did": {"do": "not there"}, "error": null, "s": 10.07, "read": 259, "wrote": 3}
+{"id": "i134-17", "did": {"do": "not there"}, "error": null, "s": 11.54, "read": 261, "wrote": 3}
+{"id": "i134-18", "did": {"do": "not there"}, "error": null, "s": 11.07, "read": 257, "wrote": 3}
+{"id": "i134-19", "did": {"do": "change", "row": "a2", "set": {"day": "Thursday"}}, "error": null, "s": 13.51, "read": 338, "wrote": 8}
+{"id": "i134-20", "did": {"do": "change", "row": "k2", "set": {"day": "Wednesday", "start": "13:45"}}, "error": null, "s": 19.63, "read": 381, "wrote": 15}
+{"id": "i134-21", "did": {"do": "change", "row": "m3", "set": {"day": "Saturday", "start": "09:00"}}, "error": null, "s": 19.72, "read": 374, "wrote": 15}
+{"id": "i134-22", "did": {"do": "change", "row": "s3", "set": {"who": "Fennimore"}}, "error": null, "s": 19.94, "read": 345, "wrote": 9}
+{"id": "i134-23", "did": {"do": "not there"}, "error": null, "s": 16.41, "read": 338, "wrote": 3}
+{"id": "i134-24", "did": {"do": "change", "row": "t2", "set": {"day": "Friday", "start": "14:00"}}, "error": null, "s": 20.89, "read": 364, "wrote": 15}
+{"id": "i134-25", "did": {"do": "not there"}, "error": null, "s": 12.83, "read": 334, "wrote": 3}
+{"id": "i134-26", "did": {"do": "change", "row": "v3", "set": {"day": "Saturday", "start": "14:00"}}, "error": null, "s": 16.12, "read": 339, "wrote": 15}
+{"id": "i134-27", "did": {"do": "not there"}, "error": null, "s": 16.93, "read": 371, "wrote": 3}
+{"id": "i134-28", "did": {"do": "answer", "file": null, "line": "then the one whole line that answers it, copied exactly. For \"what's next\" or \"where was I\", that is the line giving the next step. If a later line cancels or replaces an earlier one, use the later one."}, "error": null, "s": 27.08, "read": 333, "wrote": 53}
+{"id": "i134-29", "did": {"do": "not there"}, "error": null, "s": 13.25, "read": 248, "wrote": 3}
+{"id": "i134-30", "did": {"do": "not there"}, "error": null, "s": 10.06, "read": 249, "wrote": 3}

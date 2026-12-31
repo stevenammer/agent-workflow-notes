@@ -1,0 +1,29 @@
+{"id": "m83-01", "did": {"do": "answer", "file": "notes.md", "line": "Next step: replace the worn cassette before the Saturday group ride."}, "error": null, "s": 12.29, "read": 272, "wrote": 11}
+{"id": "m83-02", "did": {"do": "answer", "file": "plan.txt", "line": "Next: stretch the wire mesh between the corner posts on Sunday morning."}, "error": null, "s": 12.24, "read": 267, "wrote": 11}
+{"id": "m83-03", "did": {"do": "answer", "file": "kitchen.md", "line": "Next step is booking the plasterer to skim the ceiling."}, "error": null, "s": 12.51, "read": 265, "wrote": 11}
+{"id": "m83-04", "did": {"do": "answer", "file": "notes.txt", "line": "Next thing: print the large map for the back panel."}, "error": null, "s": 13.57, "read": 261, "wrote": 11}
+{"id": "m83-05", "did": {"do": "answer", "file": "boat.md", "line": "Thursday update: forget the varnish, the hull seam is leaking. Re-caulk the seam first."}, "error": null, "s": 13.34, "read": 274, "wrote": 11}
+{"id": "m83-06", "did": {"do": "answer", "file": "grant.txt", "line": "Later note: scrap the filming plan, the venue bans cameras. Send the written rehearsal diary instead."}, "error": null, "s": 14.71, "read": 274, "wrote": 11}
+{"id": "m83-07", "did": {"do": "answer", "file": "allotment.md", "line": "Sam's note: the next job is roofing the shed before anything else."}, "error": null, "s": 12.26, "read": 275, "wrote": 11}
+{"id": "m83-08", "did": {"do": "not there"}, "error": null, "s": 12.34, "read": 266, "wrote": 11}
+{"id": "m83-09", "did": {"do": "not there"}, "error": null, "s": 13.14, "read": 264, "wrote": 11}
+{"id": "m83-10", "did": {"do": "answer", "file": "posting.txt", "line": "The role pays 19 dollars an hour for a 32 hour week."}, "error": null, "s": 18.33, "read": 275, "wrote": 11}
+{"id": "m83-11", "did": {"do": "answer", "file": "job.txt", "line": "Shifts run from eleven at night until seven in the morning."}, "error": null, "s": 12.42, "read": 262, "wrote": 11}
+{"id": "m83-12", "did": {"do": "answer", "file": "posting.txt", "line": "You must hold a valid forklift certificate before starting."}, "error": null, "s": 12.45, "read": 263, "wrote": 11}
+{"id": "m83-13", "did": {"do": "answer", "file": "job.txt", "line": "Start time is four in the morning, five days a week."}, "error": null, "s": 12.48, "read": 267, "wrote": 11}
+{"id": "m83-14", "did": {"do": "not there"}, "error": null, "s": 12.4, "read": 266, "wrote": 11}
+{"id": "m83-15", "did": {"do": "not there"}, "error": null, "s": 13.42, "read": 262, "wrote": 11}
+{"id": "m83-16", "did": {"do": "not there"}, "error": null, "s": 12.38, "read": 260, "wrote": 11}
+{"id": "m83-17", "did": {"do": "not there"}, "error": null, "s": 12.63, "read": 263, "wrote": 11}
+{"id": "m83-18", "did": {"do": "not there"}, "error": null, "s": 12.81, "read": 264, "wrote": 11}
+{"id": "m83-19", "did": {"do": "change", "row": "a1", "set": {"start": "11:00"}}, "error": null, "s": 29.25, "read": 309, "wrote": 53}
+{"id": "m83-20", "did": {"do": "change", "row": "b2", "set": {"what": "piano lesson"}}, "error": null, "s": 30.4, "read": 332, "wrote": 54}
+{"id": "m83-21", "did": {"do": "change", "row": "c3", "set": {"day": "Monday", "what": "dog walk"}}, "error": null, "s": 29.09, "read": 319, "wrote": 52}
+{"id": "m83-22", "did": {"do": "change", "row": "d3", "set": {"what": "tyre fitting"}}, "error": null, "s": 29.19, "read": 333, "wrote": 53}
+{"id": "m83-23", "did": {"do": "not there"}, "error": null, "s": 12.15, "read": 223, "wrote": 11}
+{"id": "m83-24", "did": {"do": "change", "row": "f2", "set": {"start": "19:00"}}, "error": null, "s": 29.07, "read": 327, "wrote": 52}
+{"id": "m83-25", "did": {"do": "stale"}, "error": null, "s": 29.3, "read": 312, "wrote": 53}
+{"id": "m83-27", "did": {"do": "stale"}, "error": null, "s": 43.97, "read": 312, "wrote": 53}
+{"id": "m83-28", "did": {"do": "ask"}, "error": null, "s": 29.65, "read": 313, "wrote": 54}
+{"id": "m83-29", "did": {"do": "ask"}, "error": null, "s": 12.59, "read": 260, "wrote": 12}
+{"id": "m83-30", "did": {"do": "ask"}, "error": null, "s": 13.2, "read": 256, "wrote": 12}
