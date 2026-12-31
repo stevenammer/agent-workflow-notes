@@ -1,0 +1,120 @@
+{"id": "i139-001", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Jarek's cleaning is on the 12th.", "s": 0.0159, "error": null}
+{"id": "i139-002", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The coop door is now closed by hand at dusk.", "s": 0.0075, "error": null}
+{"id": "i139-003", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Osric shovels the front walk.", "s": 0.0027, "error": null}
+{"id": "i139-004", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0058, "error": null}
+{"id": "i139-005", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "  The  rent  transfer goes out on the first of the month.  ", "s": 0.0015, "error": null}
+{"id": "i139-006", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0016, "error": null}
+{"id": "i139-007", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0052, "error": null}
+{"id": "i139-008", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The soup batches are good until January.", "s": 0.0018, "error": null}
+{"id": "i139-009", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Flat 3 has the machines on Wednesday evenings.", "s": 0.0016, "error": null}
+{"id": "i139-010", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "  Clinic  visits  are every third Monday at 4 pm.  ", "s": 0.0035, "error": null}
+{"id": "i139-011", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Order sixty copies from the shop on Juniper Lane.", "s": 0.0037, "error": null}
+{"id": "i139-012", "state": "holds", "why": "The source line is still there, now in misc.md and nothing new bears on it.", "new": "The mailbox key is on the red ring.", "s": 0.0056, "error": null}
+{"id": "i139-013", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Bleed the upstairs radiator with the small brass key.", "s": 0.0073, "error": null}
+{"id": "i139-014", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Curtains for the den are 96 inches long.", "s": 0.0017, "error": null}
+{"id": "i139-015", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The meeting point is the upper car park.", "s": 0.0016, "error": null}
+{"id": "i139-016", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0041, "error": null}
+{"id": "i139-017", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Fill it with nyjer seed.", "s": 0.0017, "error": null}
+{"id": "i139-018", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0036, "error": null}
+{"id": "i139-019", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Helmets are stored in the grey locker by the door.", "s": 0.0058, "error": null}
+{"id": "i139-020", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The group meets in the back room on alternate Tuesdays.", "s": 0.0019, "error": null}
+{"id": "i139-021", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-022", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Proceeds go to the playground fund.", "s": 0.0053, "error": null}
+{"id": "i139-023", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Anouk's violin lesson is Wednesdays at 5.", "s": 0.0064, "error": null}
+{"id": "i139-024", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Pick up the salmon at the dock on Thursday.", "s": 0.0058, "error": null}
+{"id": "i139-025", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Cello pieces come right after the intermission.", "s": 0.0015, "error": null}
+{"id": "i139-026", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Ysolde calls the families on the west side.", "s": 0.0063, "error": null}
+{"id": "i139-027", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Pickles eats half a cup of kibble twice a day.", "s": 0.0033, "error": null}
+{"id": "i139-028", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The birthday cake is a lemon sponge.", "s": 0.0031, "error": null}
+{"id": "i139-029", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Zone two runs for twenty five minutes.", "s": 0.0016, "error": null}
+{"id": "i139-030", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The church hall kitchen is ours on the 2nd.", "s": 0.0076, "error": null}
+{"id": "i139-031", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The charity receipts are in the grey box.", "s": 0.0019, "error": null}
+{"id": "i139-032", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0046, "error": null}
+{"id": "i139-033", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Sales start at 8 on the 21st.", "s": 0.0016, "error": null}
+{"id": "i139-034", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "New members pay dues at the second meeting.", "s": 0.003, "error": null}
+{"id": "i139-035", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Cardboard is collected once a month.", "s": 0.0063, "error": null}
+{"id": "i139-036", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The beans are delivered every Monday.", "s": 0.0021, "error": null}
+{"id": "i139-037", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0038, "error": null}
+{"id": "i139-038", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "New gate code from Monday: 9023.", "s": 0.0019, "error": null}
+{"id": "i139-039", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The bus leaves from the library lot at 7:15.", "s": 0.0071, "error": null}
+{"id": "i139-040", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The pruning shears are on the second pegboard hook.", "s": 0.002, "error": null}
+{"id": "i139-041", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The 1950s album is on the bottom shelf of the study.", "s": 0.0022, "error": null}
+{"id": "i139-042", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "We are reading the lighthouse novel next.", "s": 0.0041, "error": null}
+{"id": "i139-043", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The water butt may be used only by plot holders on row A.", "s": 0.0038, "error": null}
+{"id": "i139-044", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "We set up on the hill behind the water works.", "s": 0.0035, "error": null}
+{"id": "i139-045", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Change a quarter of the water every second Sunday.", "s": 0.0031, "error": null}
+{"id": "i139-046", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0032, "error": null}
+{"id": "i139-047", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Our shift at the voting table is 6 to 10.", "s": 0.0039, "error": null}
+{"id": "i139-048", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Lift passes are not included in the lodge price.", "s": 0.0038, "error": null}
+{"id": "i139-049", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The stove takes the green propane canisters.", "s": 0.0053, "error": null}
+{"id": "i139-050", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "Changed the wifi password last night and haven't written a new card yet.", "s": 0.0025, "error": null}
+{"id": "i139-051", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Feed it equal parts rye flour and water.", "s": 0.0038, "error": null}
+{"id": "i139-052", "state": "holds", "why": "The source line is still there, now in misc.md and nothing new bears on it.", "new": "Orange slices are our turn on the second game.", "s": 0.0067, "error": null}
+{"id": "i139-053", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Night setting is 66 degrees.", "s": 0.0042, "error": null}
+{"id": "i139-054", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The ladder is borrowed from the neighbor at number 14.", "s": 0.0044, "error": null}
+{"id": "i139-055", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Ulric is picking Nani up from the airport.", "s": 0.0021, "error": null}
+{"id": "i139-056", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Aunt Dervla collects the kids on Mondays.", "s": 0.0057, "error": null}
+{"id": "i139-057", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0022, "error": null}
+{"id": "i139-058", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Returned seeds go in the paper envelopes, not plastic.", "s": 0.0052, "error": null}
+{"id": "i139-059", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "  We  bought  two gallons of cedar tone stain.  ", "s": 0.0018, "error": null}
+{"id": "i139-060", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The booster seat is in Aunt Ottilie's hall cupboard.", "s": 0.0047, "error": null}
+{"id": "i139-061", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "Cancelled the plumber, Leopold fitted the tap himself on Sunday.", "s": 0.0018, "error": null}
+{"id": "i139-062", "state": "holds", "why": "The source line is still there, now in misc.md and nothing new bears on it.", "new": "The ferns like the bathroom windowsill.", "s": 0.0019, "error": null}
+{"id": "i139-063", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Give the pink tablet twice a day with food.", "s": 0.0033, "error": null}
+{"id": "i139-064", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Students do not need to bring their own brushes.", "s": 0.0048, "error": null}
+{"id": "i139-065", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "We booked the large room for eight people.", "s": 0.0021, "error": null}
+{"id": "i139-066", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Visitors arrive on the morning of the 5th.", "s": 0.0046, "error": null}
+{"id": "i139-067", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The long run is six miles this month.", "s": 0.0044, "error": null}
+{"id": "i139-068", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Tickets cost three dollars each.", "s": 0.0031, "error": null}
+{"id": "i139-069", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Order the shirts in navy.", "s": 0.003, "error": null}
+{"id": "i139-070", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Site 22 is reserved for two nights.", "s": 0.006, "error": null}
+{"id": "i139-071", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Perpetua drives the morning run on Fridays.", "s": 0.0019, "error": null}
+{"id": "i139-072", "state": "holds", "why": "The source line is still there, now in misc.md and nothing new bears on it.", "new": "The key is under the third flat stone by the steps.", "s": 0.0021, "error": null}
+{"id": "i139-073", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0048, "error": null}
+{"id": "i139-074", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Hosting this round is at Philippa's place.", "s": 0.0073, "error": null}
+{"id": "i139-075", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Tamsin is choosing this week's movie.", "s": 0.0047, "error": null}
+{"id": "i139-076", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Biscuit's checkup is at the clinic on Mill Road.", "s": 0.002, "error": null}
+{"id": "i139-077", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0135, "error": null}
+{"id": "i139-078", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The green bin goes to the curb on Thursday nights.", "s": 0.0041, "error": null}
+{"id": "i139-079", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The deposit is refundable if returned by 10 am.", "s": 0.0078, "error": null}
+{"id": "i139-080", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The tuner asked for the lid to be cleared beforehand.", "s": 0.008, "error": null}
+{"id": "i139-081", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Florian is allergic to shellfish.", "s": 0.0044, "error": null}
+{"id": "i139-082", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "  Swap  tables  open at ten on the first Saturday.  ", "s": 0.0059, "error": null}
+{"id": "i139-083", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The office printer prints double sided by default.", "s": 0.003, "error": null}
+{"id": "i139-084", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The bakery holds one rye loaf for us on Saturdays.", "s": 0.0028, "error": null}
+{"id": "i139-085", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0076, "error": null}
+{"id": "i139-086", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Drafts are due to Severine by the 8th.", "s": 0.0027, "error": null}
+{"id": "i139-087", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Spanish hour is at the corner cafe by the fountain.", "s": 0.0062, "error": null}
+{"id": "i139-088", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0018, "error": null}
+{"id": "i139-089", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The rail gets two coats of forest green.", "s": 0.0041, "error": null}
+{"id": "i139-090", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Members may keep a drill for three days.", "s": 0.0074, "error": null}
+{"id": "i139-091", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The roofer comes Thursday at 9.", "s": 0.0082, "error": null}
+{"id": "i139-092", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Gift shop volunteers check in at the side entrance.", "s": 0.0046, "error": null}
+{"id": "i139-093", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Cook it at 325 for two hours.", "s": 0.0047, "error": null}
+{"id": "i139-094", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Desks go to the third floor.", "s": 0.0072, "error": null}
+{"id": "i139-095", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0043, "error": null}
+{"id": "i139-096", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "Parks office says Shelter 4 is being reroofed, we got Shelter 9.", "s": 0.0022, "error": null}
+{"id": "i139-097", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Use the wide pot for the plum jam.", "s": 0.0077, "error": null}
+{"id": "i139-098", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Fragile kitchen things are in the boxes with yellow tape.", "s": 0.0025, "error": null}
+{"id": "i139-099", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.006, "error": null}
+{"id": "i139-100", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Basil stays indoors until the nights are warm.", "s": 0.0017, "error": null}
+{"id": "i139-101", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The post office holds our mail until the 20th.", "s": 0.0018, "error": null}
+{"id": "i139-102", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The hallway color is pale oat.", "s": 0.0048, "error": null}
+{"id": "i139-103", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "The cover is stored in the south shed.", "s": 0.0019, "error": null}
+{"id": "i139-104", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Loppers are signed out from the ranger kiosk.", "s": 0.0062, "error": null}
+{"id": "i139-105", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "Vet said no more pellets for Clover, hay and greens only.", "s": 0.0068, "error": null}
+{"id": "i139-106", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Keep the speech under six minutes.", "s": 0.0049, "error": null}
+{"id": "i139-107", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.006, "error": null}
+{"id": "i139-108", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.004, "error": null}
+{"id": "i139-109", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "The yard had no cedar, so the treads are pressure treated pine.", "s": 0.0038, "error": null}
+{"id": "i139-110", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "The 6 no longer stops anywhere near the pool.", "s": 0.0022, "error": null}
+{"id": "i139-111", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "  Our  table  is bringing the lentil salad.  ", "s": 0.0041, "error": null}
+{"id": "i139-112", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "The Route 8 farm stopped selling wood this year.", "s": 0.0037, "error": null}
+{"id": "i139-113", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0062, "error": null}
+{"id": "i139-114", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-115", "state": "gone", "why": "The source line was removed and nothing like it is left.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-116", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "The fire station visit is off.", "s": 0.0057, "error": null}
+{"id": "i139-117", "state": "recheck", "why": "The source line itself has changed, so this claim needs another look.", "new": "Spray the apple trees after the petals fall.", "s": 0.0047, "error": null}
+{"id": "i139-118", "state": "recheck", "why": "A new line seems to correct or cancel this claim, so it needs another look.", "new": "The south bed floods, tomatoes are going in the raised box by the fence.", "s": 0.0018, "error": null}
+{"id": "i139-119", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "The shop will have the guitar ready Saturday.", "s": 0.0074, "error": null}
+{"id": "i139-120", "state": "holds", "why": "The source line is still there and nothing new bears on it.", "new": "Flour and sugar go in the clear bins.", "s": 0.0065, "error": null}

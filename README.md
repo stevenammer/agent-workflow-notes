@@ -38,4 +38,6 @@ Another: [do learned steps beat a plain checklist?](learned-steps/README.md) No 
 
 And one that worked: [can a small model on a cheap laptop tell you what changed?](what-changed/README.md) Good reports on 46 of 61 made-up folders, and misleading on 5.
 
+The newest: [can plain code tell when a fact has gone out of date?](does-the-fact-still-hold/README.md) Yes when the line it came from changes. When somebody adds a new line that contradicts it, the better of two builds caught 14 of 30.
+
 Local model picks and speed tests: [n100-compute-notes](https://github.com/stevenammer/n100-compute-notes).
