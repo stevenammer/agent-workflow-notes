@@ -31,3 +31,13 @@ e02c395573e585f28f35e3d7d6a87b75a42b372b92ce14b2bf3b3cbaf4995820  sealed/M83.key
 ```
 5cb15e665300f8095d2a6def4be333b527b598197b0b98a4588af21cfde38c64  SPEC.md
 ```
+
+**Last update before the run.** The late worker dropped out, so the backup plan above applies. Another AI worker built a stronger plain-code rival, and it replaces the first one. These are the final fingerprints:
+
+```
+2f070e1fc4c502622293161d20d21d1badb3904a646c354bf59e5641aaaf828d  SPEC.md
+ff20418fb2fd6a068996f450196be8d697d5927a18504cf068dbd6423c24aa19  builds/plain-codex/plain.py
+7526e0d3edc76eb3a9e5a7861c5b0ca42c1fff691ffcba5e7c1897fa0c123729  sealed/I134.final.jsonl
+371292c347978204425537b2352c098cab91fac5d3872f69dcecf521991cbb11  sealed/M83.final.jsonl
+fbcaa4b7043c9a0a2a4dc960ba687809508e3be252c87701ada325cba3ac3c26  sealed/I134.answers-codex.jsonl
+```
