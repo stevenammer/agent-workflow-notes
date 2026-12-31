@@ -25,3 +25,9 @@ f46ebaa1ed0a247813d7a20a5aebb68836117e2a660f9b356533e84e3be90d40  sealed/I134.ke
 dfdfa6eced1a2d4dea5fdc8c54fe20809f318a7d5b17d1d84ea98ab5f73ca584  sealed/M83.cases.jsonl
 e02c395573e585f28f35e3d7d6a87b75a42b372b92ce14b2bf3b3cbaf4995820  sealed/M83.keys.jsonl
 ```
+
+**Updated the same evening, still before any score.** The rules got one more amendment: a deadline of noon ET on December 31 for the last AI worker's cases, and which cases get used if they don't arrive. New fingerprint:
+
+```
+5cb15e665300f8095d2a6def4be333b527b598197b0b98a4588af21cfde38c64  SPEC.md
+```
