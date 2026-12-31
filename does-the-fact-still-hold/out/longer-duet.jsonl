@@ -1,0 +1,120 @@
+{"id": "i139-001", "state": "recheck", "why": "A new line seems to disagree with this.", "new": "Office called: Jarek's cleaning is on the 19th at the same hour.", "s": 0.0142, "error": null}
+{"id": "i139-002", "state": "recheck", "why": "The line this came from was reworded.", "new": "The coop door is now closed by hand at dusk.", "s": 0.0036, "error": null}
+{"id": "i139-003", "state": "recheck", "why": "A new line seems to disagree with this.", "new": "Osric hurt his back, Zubin has the walk for the rest of winter.", "s": 0.0021, "error": null}
+{"id": "i139-004", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.004, "error": null}
+{"id": "i139-005", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0016, "error": null}
+{"id": "i139-006", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0016, "error": null}
+{"id": "i139-007", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0046, "error": null}
+{"id": "i139-008", "state": "recheck", "why": "The line this came from was reworded.", "new": "The soup batches are good until January.", "s": 0.002, "error": null}
+{"id": "i139-009", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-010", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0021, "error": null}
+{"id": "i139-011", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0042, "error": null}
+{"id": "i139-012", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-013", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0018, "error": null}
+{"id": "i139-014", "state": "recheck", "why": "The line this came from was reworded.", "new": "Curtains for the den are 96 inches long.", "s": 0.0034, "error": null}
+{"id": "i139-015", "state": "recheck", "why": "The line this came from was reworded.", "new": "The meeting point is the upper car park.", "s": 0.0035, "error": null}
+{"id": "i139-016", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.004, "error": null}
+{"id": "i139-017", "state": "recheck", "why": "The line this came from was reworded.", "new": "Fill it with nyjer seed.", "s": 0.0038, "error": null}
+{"id": "i139-018", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0015, "error": null}
+{"id": "i139-019", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0018, "error": null}
+{"id": "i139-020", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0018, "error": null}
+{"id": "i139-021", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0016, "error": null}
+{"id": "i139-022", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.003, "error": null}
+{"id": "i139-023", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-024", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-025", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0024, "error": null}
+{"id": "i139-026", "state": "recheck", "why": "The line this came from was reworded.", "new": "Ysolde calls the families on the west side.", "s": 0.0042, "error": null}
+{"id": "i139-027", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-028", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0037, "error": null}
+{"id": "i139-029", "state": "recheck", "why": "The line this came from was reworded.", "new": "Zone two runs for twenty five minutes.", "s": 0.0018, "error": null}
+{"id": "i139-030", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0027, "error": null}
+{"id": "i139-031", "state": "recheck", "why": "The line this came from was reworded.", "new": "The charity receipts are in the grey box.", "s": 0.0078, "error": null}
+{"id": "i139-032", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0018, "error": null}
+{"id": "i139-033", "state": "recheck", "why": "The line this came from was reworded.", "new": "Sales start at 8 on the 21st.", "s": 0.0025, "error": null}
+{"id": "i139-034", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0021, "error": null}
+{"id": "i139-035", "state": "recheck", "why": "The line this came from was reworded.", "new": "Cardboard is collected once a month.", "s": 0.0017, "error": null}
+{"id": "i139-036", "state": "recheck", "why": "A new line seems to correct or cancel this.", "new": "The bean subscription is on hold until spring.", "s": 0.0019, "error": null}
+{"id": "i139-037", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0022, "error": null}
+{"id": "i139-038", "state": "recheck", "why": "A new line seems to disagree with this.", "new": "Manager texted: the gate takes 9023 from Monday.", "s": 0.0056, "error": null}
+{"id": "i139-039", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0032, "error": null}
+{"id": "i139-040", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0036, "error": null}
+{"id": "i139-041", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0054, "error": null}
+{"id": "i139-042", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0045, "error": null}
+{"id": "i139-043", "state": "recheck", "why": "The line this came from was reworded.", "new": "The water butt may be used only by plot holders on row A.", "s": 0.0043, "error": null}
+{"id": "i139-044", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-045", "state": "recheck", "why": "A new line seems to correct or cancel this.", "new": "The tank water looked clear at the last change.", "s": 0.0039, "error": null}
+{"id": "i139-046", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0065, "error": null}
+{"id": "i139-047", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-048", "state": "recheck", "why": "The line this came from was reworded.", "new": "Lift passes are not included in the lodge price.", "s": 0.0037, "error": null}
+{"id": "i139-049", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0035, "error": null}
+{"id": "i139-050", "state": "recheck", "why": "A new line seems to correct or cancel this.", "new": "Changed the wifi password last night, still need to write out a card for it.", "s": 0.0038, "error": null}
+{"id": "i139-051", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0041, "error": null}
+{"id": "i139-052", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0036, "error": null}
+{"id": "i139-053", "state": "recheck", "why": "The line this came from was reworded.", "new": "Night setting is 66 degrees.", "s": 0.004, "error": null}
+{"id": "i139-054", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0035, "error": null}
+{"id": "i139-055", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0041, "error": null}
+{"id": "i139-056", "state": "recheck", "why": "The line this came from was reworded.", "new": "Aunt Dervla collects the kids on Mondays.", "s": 0.0017, "error": null}
+{"id": "i139-057", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0037, "error": null}
+{"id": "i139-058", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0038, "error": null}
+{"id": "i139-059", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-060", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0038, "error": null}
+{"id": "i139-061", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0043, "error": null}
+{"id": "i139-062", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0048, "error": null}
+{"id": "i139-063", "state": "recheck", "why": "The line this came from was reworded.", "new": "Give the pink tablet twice a day with food.", "s": 0.0019, "error": null}
+{"id": "i139-064", "state": "recheck", "why": "The line this came from was reworded.", "new": "Students do not need to bring their own brushes.", "s": 0.0035, "error": null}
+{"id": "i139-065", "state": "recheck", "why": "The line this came from was reworded.", "new": "We booked the large room for eight people.", "s": 0.0037, "error": null}
+{"id": "i139-066", "state": "recheck", "why": "The line this came from was reworded.", "new": "Visitors arrive on the morning of the 5th.", "s": 0.004, "error": null}
+{"id": "i139-067", "state": "recheck", "why": "The line this came from was reworded.", "new": "The long run is six miles this month.", "s": 0.004, "error": null}
+{"id": "i139-068", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0083, "error": null}
+{"id": "i139-069", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0023, "error": null}
+{"id": "i139-070", "state": "recheck", "why": "A new line seems to disagree with this.", "new": "Ranger says our two nights are on site 31.", "s": 0.0047, "error": null}
+{"id": "i139-071", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0048, "error": null}
+{"id": "i139-072", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0039, "error": null}
+{"id": "i139-073", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0062, "error": null}
+{"id": "i139-074", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-075", "state": "recheck", "why": "The line this came from was reworded.", "new": "Tamsin is choosing this week's movie.", "s": 0.0018, "error": null}
+{"id": "i139-076", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0045, "error": null}
+{"id": "i139-077", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0021, "error": null}
+{"id": "i139-078", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-079", "state": "recheck", "why": "The line this came from was reworded.", "new": "The deposit is refundable if returned by 10 am.", "s": 0.0021, "error": null}
+{"id": "i139-080", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.004, "error": null}
+{"id": "i139-081", "state": "recheck", "why": "The line this came from was reworded.", "new": "Florian is allergic to shellfish.", "s": 0.0068, "error": null}
+{"id": "i139-082", "state": "recheck", "why": "A new line seems to correct or cancel this.", "new": "Last month the swap was busy right from opening.", "s": 0.0041, "error": null}
+{"id": "i139-083", "state": "recheck", "why": "A new line seems to disagree with this.", "new": "The office printer is loud when printing double sided.", "s": 0.0068, "error": null}
+{"id": "i139-084", "state": "recheck", "why": "The line this came from was reworded.", "new": "The bakery holds one rye loaf for us on Saturdays.", "s": 0.004, "error": null}
+{"id": "i139-085", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0022, "error": null}
+{"id": "i139-086", "state": "recheck", "why": "A new line seems to disagree with this.", "new": "Severine says the 15th is fine for drafts.", "s": 0.0042, "error": null}
+{"id": "i139-087", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-088", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0021, "error": null}
+{"id": "i139-089", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-090", "state": "recheck", "why": "The line this came from was reworded.", "new": "Members may keep a drill for three days.", "s": 0.0018, "error": null}
+{"id": "i139-091", "state": "recheck", "why": "The line this came from was reworded.", "new": "The roofer comes Thursday at 9.", "s": 0.0043, "error": null}
+{"id": "i139-092", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0026, "error": null}
+{"id": "i139-093", "state": "recheck", "why": "The line this came from was reworded.", "new": "Cook it at 325 for two hours.", "s": 0.0046, "error": null}
+{"id": "i139-094", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-095", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-096", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0022, "error": null}
+{"id": "i139-097", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0023, "error": null}
+{"id": "i139-098", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0018, "error": null}
+{"id": "i139-099", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0016, "error": null}
+{"id": "i139-100", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0043, "error": null}
+{"id": "i139-101", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0027, "error": null}
+{"id": "i139-102", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0023, "error": null}
+{"id": "i139-103", "state": "recheck", "why": "The line this came from was reworded.", "new": "The cover is stored in the south shed.", "s": 0.0047, "error": null}
+{"id": "i139-104", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0021, "error": null}
+{"id": "i139-105", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0019, "error": null}
+{"id": "i139-106", "state": "recheck", "why": "The line this came from was reworded.", "new": "Keep the speech under six minutes.", "s": 0.0047, "error": null}
+{"id": "i139-107", "state": "recheck", "why": "The line this came from was reworded.", "new": "The addresses are in the spreadsheet on the old tablet.", "s": 0.0018, "error": null}
+{"id": "i139-108", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-109", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-110", "state": "recheck", "why": "A new line seems to correct or cancel this.", "new": "Route 6 ends at the hospital these days, the pool stop is served by the 11.", "s": 0.002, "error": null}
+{"id": "i139-111", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.003, "error": null}
+{"id": "i139-112", "state": "recheck", "why": "A new line seems to correct or cancel this.", "new": "The Route 8 farm sold its last cord in autumn and closed the woodlot.", "s": 0.0018, "error": null}
+{"id": "i139-113", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-114", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.002, "error": null}
+{"id": "i139-115", "state": "gone", "why": "The line this came from was removed.", "new": null, "s": 0.0017, "error": null}
+{"id": "i139-116", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0047, "error": null}
+{"id": "i139-117", "state": "recheck", "why": "The line this came from was reworded.", "new": "Spray the apple trees after the petals fall.", "s": 0.0018, "error": null}
+{"id": "i139-118", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0035, "error": null}
+{"id": "i139-119", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0048, "error": null}
+{"id": "i139-120", "state": "holds", "why": "The line is still there and nothing new touches it.", "new": null, "s": 0.0023, "error": null}

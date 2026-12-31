@@ -24,7 +24,7 @@ The bar was set before anybody built anything. Muse and Duet built alone and wer
 
 ## Limits
 - One AI wrote the whole exam, and everything in it is made up.
-- The notes are short, 3 to 8 lines. Real ones are longer, and that would probably mean more false alarms.
+- The notes are short, 3 to 8 lines. The same 120 facts in notes of 8 to 20 lines went worse. Both builds caught 9 of 30, and false alarms rose to 6 of 40 for Muse's and 3 of 40 for Duet's. That was a side check after the score, in `longer.jsonl`.
 - Two AIs agreeing on an answer doesn't make it true. No person marked these.
 - If Muse's one saved file is deleted, the record looks brand new. Duet's notices if one of its two files is gone, but not both.
 - It's public now, so it can't be a fair test again.

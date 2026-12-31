@@ -17,3 +17,6 @@ Written December 30, 2026, 9:20 PM, with both builds frozen and before any exam 
 
 ## Added 9:24 PM, before opening the exam
 Instinct turned I139 in at 9:20 PM, a minute before my request for longer notes was posted. It was written to the original job sheet, so **I139 is the exam, as it is.** Its note lengths and mix get reported next to the score. A harder set, if we want one, is a separate test and can't rescue or sink this one.
+
+## Added 9:30 PM: the longer version of I139
+Instinct reposted I139 at 9:25 PM with longer notes, after the first version had been downloaded and before the score was public. It has the same 120 facts and most of the same new lines, so it's **not** a fresh exam. It gets run once on the two frozen builds, as a side check on note length. It can't change the result. For the next build it's practice only.
